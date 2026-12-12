@@ -1,6 +1,6 @@
 # Islas Cambiantes — Diseño, arquitectura e ingeniería para Roblox
 
-**Estado:** vertical slice local 0.9; mantiene la expedición en tres islas, sin luces dinámicas y con prompts controlados en servidor. Falta probarlo y medirlo en Roblox Studio.
+**Estado:** vertical slice local de diagnóstico 1.0; mantiene la expedición en tres islas y los prompts controlados en servidor, pero elimina rótulos 3D creados durante el inicio y cuatro estructuras físicas de orientación con sus soportes. No se ha probado ni medido en Roblox Studio.
 
 **Plataforma:** Roblox Experience, móvil primero; PC y gamepad compatibles.
 
@@ -10,7 +10,7 @@
 
 **Primera vez en Studio:** sigue la [guía para principiantes](PRIMEROS_PASOS_ROBLOX_STUDIO.md). El flujo acordado es entregar cada iteración en un ZIP que se abre localmente en Roblox Studio.
 
-> La versión 0.9 es un Place local de prueba; no se ha ejecutado aún dentro de Roblox Studio, no incluye persistencia o compras y no está publicada como experiencia de Roblox. La arquitectura posterior descrita aquí sigue siendo propuesta.
+> La versión 1.0 es un Place local de diagnóstico; no se ha ejecutado ni perfilado dentro de Roblox Studio, no incluye persistencia o compras y no está publicada como experiencia de Roblox. Quitar GUI 3D dinámicas reduce instancias creadas por scripts, pero no demuestra una mejora de FPS ni resuelve el lag de carga/editor. La arquitectura posterior descrita aquí sigue siendo propuesta.
 
 ---
 
@@ -477,6 +477,8 @@ Primera ronda cualitativa con grupos pequeños: ¿entienden el objetivo?, ¿se c
 - Sin editor abierto ni chat libre creado por jugadores en el lanzamiento.
 - Prototipo primero en un Place; separar Puerto y Expedición en Places distintos cuando el bucle y el grupo estén probados.
 
-**Implementado en la vertical slice 0.9:** se conservan las tres islas separadas, el bajo número de instancias y la guía de rumbo de 0.8. No hay `PointLight`; el HUD consulta la zona cada 0,5 s. El HUD ya no modifica propiedades locales de los `ProximityPrompt`: el servidor habilita recogida/entrega según si participantes tienen luz y valida cada activación. En solitario, la baliza no ofrece entrega con las manos vacías. La distancia mínima entre esferas y balizas sigue en 194,2 studs.
+**Base implementada en la vertical slice 0.9:** se conservan las tres islas separadas, no hay `PointLight`, el HUD consulta la zona cada 0,5 s y el servidor habilita/valida los `ProximityPrompt`. En solitario, la baliza no ofrece entrega con las manos vacías. La distancia mínima entre esferas y balizas es 194,2 studs.
 
-**Verificación pendiente:** sintaxis Luau, Place XML, configuración de prompts, ZIP y reconstrucción se validan estáticamente. No se ha ejecutado ni perfilado en Roblox Studio. Si el editor va lento antes de pulsar Play, los scripts de juego aún no se están ejecutando; hay que distinguirlo de una caída durante la partida.
+**Cambio diagnóstico de la vertical slice 1.0:** los scripts ya no crean 13 `BillboardGui` flotantes (cada uno con texto y borde), ni `Highlight` temporales al recoger/entregar. También se quitan cuatro estructuras físicas de orientación y sus ocho soportes: son 12 piezas físicas menos. Los caminos se distinguen por color y el HUD conserva la guía de rumbo. Se reduce trabajo de inicialización y replicación en el servidor como hipótesis medible; no se afirma que esto mejore FPS o resuelva el lag. La reducción no identifica si el problema viene del editor, de la carga del Place, de Play o de otro componente.
+
+**Verificación pendiente:** el XML, configuración de prompts y archivos del ZIP se pueden validar estáticamente; todavía hace falta medir rendimiento y probar el flujo en Roblox Studio. Si el editor va lento antes de pulsar Play, los scripts de juego aún no se están ejecutando; hay que distinguirlo de un tirón al entrar en Play y de lag sostenido durante la partida.

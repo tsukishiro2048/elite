@@ -1,4 +1,4 @@
-"""Generate the Rojo/Roda project tree for Islas Cambiantes v0.9."""
+"""Generate the Rojo/Roda project tree for Islas Cambiantes v1.0."""
 
 import json
 from pathlib import Path
@@ -45,28 +45,6 @@ def prompt(action, object_text, enabled=False, hold=0.2, distance=12):
             "Enabled": enabled,
         },
     )
-
-
-def add_signpost(children, name, x, z, color):
-    """Add a low, non-blocking signboard and its two supports."""
-    children[name] = part(
-        name,
-        [8, 2.8, 0.5],
-        [x, 5, z],
-        color,
-        "WoodPlanks",
-        extra={"CanCollide": False, "CanTouch": False},
-    )
-    for suffix, offset in (("PosteA", -3), ("PosteB", 3)):
-        post_name = f"{name}_{suffix}"
-        children[post_name] = part(
-            post_name,
-            [0.5, 2.4, 0.5],
-            [x + offset, 3.2, z],
-            [0.42, 0.31, 0.2],
-            "WoodPlanks",
-            extra={"CanCollide": False, "CanTouch": False},
-        )
 
 
 def build_world():
@@ -133,40 +111,40 @@ def build_world():
             "CaminoInicio", [8, 0.28, 52], [0, 2.14, 0], [0.52, 0.42, 0.3], "WoodPlanks"
         ),
         "PuenteHaciaLuces": part(
-            "PuenteHaciaLuces", [48, 0.28, 8], [-62, 2.14, 0], [0.52, 0.42, 0.3], "WoodPlanks"
+            "PuenteHaciaLuces", [48, 0.28, 8], [-62, 2.14, 0], [0.2, 0.62, 0.58], "WoodPlanks"
         ),
         "RielLucesNorte": part(
-            "RielLucesNorte", [48, 2, 1], [-62, 3.1, -4.5], [0.4, 0.32, 0.24], "WoodPlanks"
+            "RielLucesNorte", [48, 2, 1], [-62, 3.1, -4.5], [0.18, 0.48, 0.45], "WoodPlanks"
         ),
         "RielLucesSur": part(
-            "RielLucesSur", [48, 2, 1], [-62, 3.1, 4.5], [0.4, 0.32, 0.24], "WoodPlanks"
+            "RielLucesSur", [48, 2, 1], [-62, 3.1, 4.5], [0.18, 0.48, 0.45], "WoodPlanks"
         ),
         "PuenteHaciaBalizas": part(
-            "PuenteHaciaBalizas", [48, 0.28, 8], [62, 2.14, 0], [0.52, 0.42, 0.3], "WoodPlanks"
+            "PuenteHaciaBalizas", [48, 0.28, 8], [62, 2.14, 0], [0.82, 0.6, 0.28], "WoodPlanks"
         ),
         "RielBalizasNorte": part(
-            "RielBalizasNorte", [48, 2, 1], [62, 3.1, -4.5], [0.4, 0.32, 0.24], "WoodPlanks"
+            "RielBalizasNorte", [48, 2, 1], [62, 3.1, -4.5], [0.68, 0.44, 0.2], "WoodPlanks"
         ),
         "RielBalizasSur": part(
-            "RielBalizasSur", [48, 2, 1], [62, 3.1, 4.5], [0.4, 0.32, 0.24], "WoodPlanks"
+            "RielBalizasSur", [48, 2, 1], [62, 3.1, 4.5], [0.68, 0.44, 0.2], "WoodPlanks"
         ),
         "CaminoFragmentos": part(
-            "CaminoFragmentos", [6, 0.28, 56], [-116, 2.14, 0], [0.52, 0.42, 0.3], "WoodPlanks"
+            "CaminoFragmentos", [6, 0.28, 56], [-116, 2.14, 0], [0.2, 0.62, 0.58], "WoodPlanks"
         ),
         "CaminoFragmentoOeste": part(
-            "CaminoFragmentoOeste", [30, 0.28, 5], [-131, 2.14, -20], [0.52, 0.42, 0.3], "WoodPlanks"
+            "CaminoFragmentoOeste", [30, 0.28, 5], [-131, 2.14, -20], [0.2, 0.62, 0.58], "WoodPlanks"
         ),
         "CaminoFragmentoEste": part(
-            "CaminoFragmentoEste", [30, 0.28, 5], [-101, 2.14, 20], [0.52, 0.42, 0.3], "WoodPlanks"
+            "CaminoFragmentoEste", [30, 0.28, 5], [-101, 2.14, 20], [0.2, 0.62, 0.58], "WoodPlanks"
         ),
         "CaminoBalizas": part(
-            "CaminoBalizas", [6, 0.28, 56], [116, 2.14, 0], [0.52, 0.42, 0.3], "WoodPlanks"
+            "CaminoBalizas", [6, 0.28, 56], [116, 2.14, 0], [0.82, 0.6, 0.28], "WoodPlanks"
         ),
         "CaminoBalizaOeste": part(
-            "CaminoBalizaOeste", [30, 0.28, 5], [101, 2.14, -20], [0.52, 0.42, 0.3], "WoodPlanks"
+            "CaminoBalizaOeste", [30, 0.28, 5], [101, 2.14, -20], [0.82, 0.6, 0.28], "WoodPlanks"
         ),
         "CaminoBalizaEste": part(
-            "CaminoBalizaEste", [30, 0.28, 5], [131, 2.14, 20], [0.52, 0.42, 0.3], "WoodPlanks"
+            "CaminoBalizaEste", [30, 0.28, 5], [131, 2.14, 20], [0.82, 0.6, 0.28], "WoodPlanks"
         ),
         "PuntoDeAparicion": part(
             "PuntoDeAparicion", [2, 1, 2], [0, 3, 0], [0.36, 0.79, 0.76], "Neon",
@@ -200,11 +178,7 @@ def build_world():
         ),
     }
 
-    # Nearby, non-blocking wayfinding signs support the HUD without crowding the view.
-    add_signpost(expedition_children, "SenalLucesCentro", -36, 8, [0.2, 0.78, 0.76])
-    add_signpost(expedition_children, "SenalSantuarioCentro", 36, 8, [1.0, 0.66, 0.28])
-    add_signpost(expedition_children, "SenalCentroLuces", -85, 8, [0.2, 0.78, 0.76])
-    add_signpost(expedition_children, "SenalCentroSantuario", 85, 8, [1.0, 0.66, 0.28])
+    # Teal paths lead west to the lights; amber paths lead east to the beacons.
 
     # Pickups live on the west island; delivery beacons live on the east island.
     # The strict threshold matches the documented minimum separation.
@@ -273,7 +247,7 @@ def build_world():
 
 
 project = {
-    "name": "Islas Cambiantes - Vertical Slice 0.9",
+    "name": "Islas Cambiantes - Vertical Slice 1.0",
     "tree": {
         "$className": "DataModel",
         "Workspace": {
@@ -292,18 +266,18 @@ project = {
         },
         "ServerScriptService": {
             "$className": "ServerScriptService",
-            "Main.server.lua": {"$path": "v0.9/Main.server.lua"},
+            "Main.server.lua": {"$path": "v1.0/Main.server.lua"},
             "Services": {
                 "$className": "Folder",
-                "MissionService": {"$path": "v0.9/Services/MissionService.lua"},
-                "ObjectiveService": {"$path": "v0.9/Services/ObjectiveService.lua"},
+                "MissionService": {"$path": "v1.0/Services/MissionService.lua"},
+                "ObjectiveService": {"$path": "v1.0/Services/ObjectiveService.lua"},
             },
         },
         "StarterPlayer": {
             "$className": "StarterPlayer",
             "StarterPlayerScripts": {
                 "$className": "StarterPlayerScripts",
-                "HUD.client.lua": {"$path": "v0.9/HUD.client.lua"},
+                "HUD.client.lua": {"$path": "v1.0/HUD.client.lua"},
             },
         },
     },

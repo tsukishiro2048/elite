@@ -1,5 +1,5 @@
 {
-  "name": "Islas Cambiantes - Vertical Slice 0.9",
+  "name": "Islas Cambiantes - Vertical Slice 1.0",
   "tree": {
     "$className": "DataModel",
     "Workspace": {
@@ -284,9 +284,9 @@
               "CanCollide": true,
               "Material": "WoodPlanks",
               "Color": [
-                0.52,
-                0.42,
-                0.3
+                0.2,
+                0.62,
+                0.58
               ],
               "Position": [
                 -62,
@@ -309,9 +309,9 @@
               "CanCollide": true,
               "Material": "WoodPlanks",
               "Color": [
-                0.4,
-                0.32,
-                0.24
+                0.18,
+                0.48,
+                0.45
               ],
               "Position": [
                 -62,
@@ -334,9 +334,9 @@
               "CanCollide": true,
               "Material": "WoodPlanks",
               "Color": [
-                0.4,
-                0.32,
-                0.24
+                0.18,
+                0.48,
+                0.45
               ],
               "Position": [
                 -62,
@@ -359,9 +359,9 @@
               "CanCollide": true,
               "Material": "WoodPlanks",
               "Color": [
-                0.52,
-                0.42,
-                0.3
+                0.82,
+                0.6,
+                0.28
               ],
               "Position": [
                 62,
@@ -384,9 +384,9 @@
               "CanCollide": true,
               "Material": "WoodPlanks",
               "Color": [
-                0.4,
-                0.32,
-                0.24
+                0.68,
+                0.44,
+                0.2
               ],
               "Position": [
                 62,
@@ -409,9 +409,9 @@
               "CanCollide": true,
               "Material": "WoodPlanks",
               "Color": [
-                0.4,
-                0.32,
-                0.24
+                0.68,
+                0.44,
+                0.2
               ],
               "Position": [
                 62,
@@ -434,9 +434,9 @@
               "CanCollide": true,
               "Material": "WoodPlanks",
               "Color": [
-                0.52,
-                0.42,
-                0.3
+                0.2,
+                0.62,
+                0.58
               ],
               "Position": [
                 -116,
@@ -459,9 +459,9 @@
               "CanCollide": true,
               "Material": "WoodPlanks",
               "Color": [
-                0.52,
-                0.42,
-                0.3
+                0.2,
+                0.62,
+                0.58
               ],
               "Position": [
                 -131,
@@ -484,9 +484,9 @@
               "CanCollide": true,
               "Material": "WoodPlanks",
               "Color": [
-                0.52,
-                0.42,
-                0.3
+                0.2,
+                0.62,
+                0.58
               ],
               "Position": [
                 -101,
@@ -509,9 +509,9 @@
               "CanCollide": true,
               "Material": "WoodPlanks",
               "Color": [
-                0.52,
-                0.42,
-                0.3
+                0.82,
+                0.6,
+                0.28
               ],
               "Position": [
                 116,
@@ -534,9 +534,9 @@
               "CanCollide": true,
               "Material": "WoodPlanks",
               "Color": [
-                0.52,
-                0.42,
-                0.3
+                0.82,
+                0.6,
+                0.28
               ],
               "Position": [
                 101,
@@ -559,9 +559,9 @@
               "CanCollide": true,
               "Material": "WoodPlanks",
               "Color": [
-                0.52,
-                0.42,
-                0.3
+                0.82,
+                0.6,
+                0.28
               ],
               "Position": [
                 131,
@@ -721,318 +721,6 @@
                 "RequiresLineOfSight": false,
                 "Enabled": false
               }
-            }
-          },
-          "SenalLucesCentro": {
-            "$className": "Part",
-            "$properties": {
-              "Anchored": true,
-              "CanCollide": false,
-              "Material": "WoodPlanks",
-              "Color": [
-                0.2,
-                0.78,
-                0.76
-              ],
-              "Position": [
-                -36,
-                5,
-                8
-              ],
-              "Size": [
-                8,
-                2.8,
-                0.5
-              ],
-              "TopSurface": "Smooth",
-              "BottomSurface": "Smooth",
-              "CanTouch": false
-            }
-          },
-          "SenalLucesCentro_PosteA": {
-            "$className": "Part",
-            "$properties": {
-              "Anchored": true,
-              "CanCollide": false,
-              "Material": "WoodPlanks",
-              "Color": [
-                0.42,
-                0.31,
-                0.2
-              ],
-              "Position": [
-                -39,
-                3.2,
-                8
-              ],
-              "Size": [
-                0.5,
-                2.4,
-                0.5
-              ],
-              "TopSurface": "Smooth",
-              "BottomSurface": "Smooth",
-              "CanTouch": false
-            }
-          },
-          "SenalLucesCentro_PosteB": {
-            "$className": "Part",
-            "$properties": {
-              "Anchored": true,
-              "CanCollide": false,
-              "Material": "WoodPlanks",
-              "Color": [
-                0.42,
-                0.31,
-                0.2
-              ],
-              "Position": [
-                -33,
-                3.2,
-                8
-              ],
-              "Size": [
-                0.5,
-                2.4,
-                0.5
-              ],
-              "TopSurface": "Smooth",
-              "BottomSurface": "Smooth",
-              "CanTouch": false
-            }
-          },
-          "SenalSantuarioCentro": {
-            "$className": "Part",
-            "$properties": {
-              "Anchored": true,
-              "CanCollide": false,
-              "Material": "WoodPlanks",
-              "Color": [
-                1.0,
-                0.66,
-                0.28
-              ],
-              "Position": [
-                36,
-                5,
-                8
-              ],
-              "Size": [
-                8,
-                2.8,
-                0.5
-              ],
-              "TopSurface": "Smooth",
-              "BottomSurface": "Smooth",
-              "CanTouch": false
-            }
-          },
-          "SenalSantuarioCentro_PosteA": {
-            "$className": "Part",
-            "$properties": {
-              "Anchored": true,
-              "CanCollide": false,
-              "Material": "WoodPlanks",
-              "Color": [
-                0.42,
-                0.31,
-                0.2
-              ],
-              "Position": [
-                33,
-                3.2,
-                8
-              ],
-              "Size": [
-                0.5,
-                2.4,
-                0.5
-              ],
-              "TopSurface": "Smooth",
-              "BottomSurface": "Smooth",
-              "CanTouch": false
-            }
-          },
-          "SenalSantuarioCentro_PosteB": {
-            "$className": "Part",
-            "$properties": {
-              "Anchored": true,
-              "CanCollide": false,
-              "Material": "WoodPlanks",
-              "Color": [
-                0.42,
-                0.31,
-                0.2
-              ],
-              "Position": [
-                39,
-                3.2,
-                8
-              ],
-              "Size": [
-                0.5,
-                2.4,
-                0.5
-              ],
-              "TopSurface": "Smooth",
-              "BottomSurface": "Smooth",
-              "CanTouch": false
-            }
-          },
-          "SenalCentroLuces": {
-            "$className": "Part",
-            "$properties": {
-              "Anchored": true,
-              "CanCollide": false,
-              "Material": "WoodPlanks",
-              "Color": [
-                0.2,
-                0.78,
-                0.76
-              ],
-              "Position": [
-                -85,
-                5,
-                8
-              ],
-              "Size": [
-                8,
-                2.8,
-                0.5
-              ],
-              "TopSurface": "Smooth",
-              "BottomSurface": "Smooth",
-              "CanTouch": false
-            }
-          },
-          "SenalCentroLuces_PosteA": {
-            "$className": "Part",
-            "$properties": {
-              "Anchored": true,
-              "CanCollide": false,
-              "Material": "WoodPlanks",
-              "Color": [
-                0.42,
-                0.31,
-                0.2
-              ],
-              "Position": [
-                -88,
-                3.2,
-                8
-              ],
-              "Size": [
-                0.5,
-                2.4,
-                0.5
-              ],
-              "TopSurface": "Smooth",
-              "BottomSurface": "Smooth",
-              "CanTouch": false
-            }
-          },
-          "SenalCentroLuces_PosteB": {
-            "$className": "Part",
-            "$properties": {
-              "Anchored": true,
-              "CanCollide": false,
-              "Material": "WoodPlanks",
-              "Color": [
-                0.42,
-                0.31,
-                0.2
-              ],
-              "Position": [
-                -82,
-                3.2,
-                8
-              ],
-              "Size": [
-                0.5,
-                2.4,
-                0.5
-              ],
-              "TopSurface": "Smooth",
-              "BottomSurface": "Smooth",
-              "CanTouch": false
-            }
-          },
-          "SenalCentroSantuario": {
-            "$className": "Part",
-            "$properties": {
-              "Anchored": true,
-              "CanCollide": false,
-              "Material": "WoodPlanks",
-              "Color": [
-                1.0,
-                0.66,
-                0.28
-              ],
-              "Position": [
-                85,
-                5,
-                8
-              ],
-              "Size": [
-                8,
-                2.8,
-                0.5
-              ],
-              "TopSurface": "Smooth",
-              "BottomSurface": "Smooth",
-              "CanTouch": false
-            }
-          },
-          "SenalCentroSantuario_PosteA": {
-            "$className": "Part",
-            "$properties": {
-              "Anchored": true,
-              "CanCollide": false,
-              "Material": "WoodPlanks",
-              "Color": [
-                0.42,
-                0.31,
-                0.2
-              ],
-              "Position": [
-                82,
-                3.2,
-                8
-              ],
-              "Size": [
-                0.5,
-                2.4,
-                0.5
-              ],
-              "TopSurface": "Smooth",
-              "BottomSurface": "Smooth",
-              "CanTouch": false
-            }
-          },
-          "SenalCentroSantuario_PosteB": {
-            "$className": "Part",
-            "$properties": {
-              "Anchored": true,
-              "CanCollide": false,
-              "Material": "WoodPlanks",
-              "Color": [
-                0.42,
-                0.31,
-                0.2
-              ],
-              "Position": [
-                88,
-                3.2,
-                8
-              ],
-              "Size": [
-                0.5,
-                2.4,
-                0.5
-              ],
-              "TopSurface": "Smooth",
-              "BottomSurface": "Smooth",
-              "CanTouch": false
             }
           },
           "PedestalLuz_1": {
@@ -1448,15 +1136,15 @@
     "ServerScriptService": {
       "$className": "ServerScriptService",
       "Main.server.lua": {
-        "$path": "v0.9/Main.server.lua"
+        "$path": "v1.0/Main.server.lua"
       },
       "Services": {
         "$className": "Folder",
         "MissionService": {
-          "$path": "v0.9/Services/MissionService.lua"
+          "$path": "v1.0/Services/MissionService.lua"
         },
         "ObjectiveService": {
-          "$path": "v0.9/Services/ObjectiveService.lua"
+          "$path": "v1.0/Services/ObjectiveService.lua"
         }
       }
     },
@@ -1465,7 +1153,7 @@
       "StarterPlayerScripts": {
         "$className": "StarterPlayerScripts",
         "HUD.client.lua": {
-          "$path": "v0.9/HUD.client.lua"
+          "$path": "v1.0/HUD.client.lua"
         }
       }
     }

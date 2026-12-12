@@ -1,10 +1,11 @@
-ISLAS CAMBIANTES — VERTICAL SLICE 0.9
+ISLAS CAMBIANTES — VERTICAL SLICE 1.0 (DIAGNÓSTICO)
 
 ABRIR
 1. Extrae todo el ZIP; no abras el Place dentro del archivo comprimido.
 2. En Roblox Studio, elige Archivo > Abrir desde archivo.
-3. Abre IslasCambiantes_Prueba_0.9.rbxlx (comprueba el 0.9).
-4. Pulsa Play. Sigue el rumbo del HUD y los letreros cercanos. Usa E para interactuar.
+3. Abre IslasCambiantes_Prueba_1.0.rbxlx.
+4. Primero observa el editor antes de pulsar Play. Luego pulsa Play y fíjate si el tirón ocurre solo al entrar o si continúa mientras juegas.
+5. Usa E para iniciar junto al tablón. En la expedición, recoge una esfera al oeste y entrégala en una baliza apagada al este.
 
 OBJETIVO
 - Centro: inicio.
@@ -12,8 +13,8 @@ OBJETIVO
 - Este: entrega la esfera en una baliza apagada.
 - Enciende tres balizas para abrir la salida dorada.
 
-Los prompts los controla el servidor; en solitario, la baliza no ofrece entrega si no llevas una luz. El HUD actualiza el rumbo dos veces por segundo. El mapa no contiene PointLights.
+Esta versión de diagnóstico quita rótulos 3D creados por scripts, cuatro estructuras físicas de orientación (con ocho soportes) y efectos Highlight temporales. Los caminos son turquesa hacia las luces y ámbar hacia las balizas. Se mantienen los materiales y colores de las balizas. Es una reducción de trabajo/instancias, no una mejora de FPS confirmada: aquí no se puede medir Roblox Studio. Las versiones anteriores tampoco tenían PointLights.
 
-Si no puedes avanzar, anota si el prompt E aparece. Para errores, abre Vista > Salida y comparte el primer mensaje rojo.
+Si notas lag, indica si ocurre (a) solo al abrir el proyecto, (b) solo al pulsar Play, (c) durante toda la partida o (d) en todos esos momentos. Si puedes, comparte una captura de Vista > Performance Stats mientras ocurre y el primer mensaje rojo de Vista > Salida. Anota también si aparecen los prompts E, si recoge/entrega y si el contador avanza.
 
-El Place aún no se ha probado ni perfilado en Roblox Studio. No publiques la experiencia. Las semillas de sesión no se guardan al cerrar la prueba.
+No se ha validado el flujo en Roblox Studio. No publiques la experiencia. Las semillas de sesión no se guardan al cerrar la prueba.
