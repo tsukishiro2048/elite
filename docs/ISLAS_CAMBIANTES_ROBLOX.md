@@ -1,6 +1,6 @@
 # Islas Cambiantes — Diseño, arquitectura e ingeniería para Roblox
 
-**Estado:** vertical slice local de diagnóstico 1.0; mantiene la expedición en tres islas y los prompts controlados en servidor, pero elimina rótulos 3D creados durante el inicio y cuatro estructuras físicas de orientación con sus soportes. No se ha probado ni medido en Roblox Studio.
+**Estado:** vertical slice local de estabilidad 1.1; mantiene la expedición en tres islas, prompts controlados en servidor y ahora muestra contadores separados de luces recogidas y balizas activadas. Conserva la reducción de instancias de v1.0. No se ha probado ni perfilado en Roblox Studio.
 
 **Plataforma:** Roblox Experience, móvil primero; PC y gamepad compatibles.
 
@@ -10,7 +10,7 @@
 
 **Primera vez en Studio:** sigue la [guía para principiantes](PRIMEROS_PASOS_ROBLOX_STUDIO.md). El flujo acordado es entregar cada iteración en un ZIP que se abre localmente en Roblox Studio.
 
-> La versión 1.0 es un Place local de diagnóstico; no se ha ejecutado ni perfilado dentro de Roblox Studio, no incluye persistencia o compras y no está publicada como experiencia de Roblox. Quitar GUI 3D dinámicas reduce instancias creadas por scripts, pero no demuestra una mejora de FPS ni resuelve el lag de carga/editor. La arquitectura posterior descrita aquí sigue siendo propuesta.
+> La versión 1.1 es un Place local para comprobar el bucle principal; no se ha ejecutado ni perfilado dentro de Roblox Studio, no incluye persistencia o compras y no está publicada como experiencia de Roblox. El HUD diferencia el contador de luces recogidas del de balizas activadas para localizar dónde se detiene la interacción; esto mejora la observabilidad, no demuestra que la mecánica o el rendimiento estén corregidos. La arquitectura posterior descrita aquí sigue siendo propuesta.
 
 ---
 
@@ -481,4 +481,6 @@ Primera ronda cualitativa con grupos pequeños: ¿entienden el objetivo?, ¿se c
 
 **Cambio diagnóstico de la vertical slice 1.0:** los scripts ya no crean 13 `BillboardGui` flotantes (cada uno con texto y borde), ni `Highlight` temporales al recoger/entregar. También se quitan cuatro estructuras físicas de orientación y sus ocho soportes: son 12 piezas físicas menos. Los caminos se distinguen por color y el HUD conserva la guía de rumbo. Se reduce trabajo de inicialización y replicación en el servidor como hipótesis medible; no se afirma que esto mejore FPS o resuelva el lag. La reducción no identifica si el problema viene del editor, de la carga del Place, de Play o de otro componente.
 
-**Verificación pendiente:** el XML, configuración de prompts y archivos del ZIP se pueden validar estáticamente; todavía hace falta medir rendimiento y probar el flujo en Roblox Studio. Si el editor va lento antes de pulsar Play, los scripts de juego aún no se están ejecutando; hay que distinguirlo de un tirón al entrar en Play y de lag sostenido durante la partida.
+**Cambio de estabilidad de la vertical slice 1.1:** el HUD muestra `Luces: n/3 · Balizas: n/3` leyendo `LightsCollected`, `LightsTotal`, `BeaconsLit` y `BeaconsTotal`, atributos que el servidor ya publica. El objetivo es distinguir una recogida registrada de una entrega registrada durante la prueba, sin crear nuevos objetos de UI ni cambiar las reglas de la misión.
+
+**Verificación pendiente:** el XML, configuración de prompts y archivos del ZIP se pueden validar estáticamente; todavía hace falta medir rendimiento y probar el flujo en Roblox Studio. La captura y los contadores permitirán saber si no aparece el prompt, si la recogida no se registra, o si falla la entrega. También hay que distinguir lag antes de Play, tirón al entrar en Play y lag sostenido.

@@ -2,21 +2,21 @@
 
 No necesitas saber programar. El ZIP contiene un Place listo para abrir; no tienes que copiar ni pegar código.
 
-## Versión 1.0 — prueba de diagnóstico
+## Versión 1.1 — estabilidad del bucle principal
 
 La expedición tiene tres islas: **centro** (inicio), **oeste** (recoger esferas) y **este** (entregar en balizas). Sigue el rumbo del HUD: sin luz, ve al oeste; con luz, cruza al este. Enciende tres balizas para abrir la salida dorada.
 
-Para aislar una posible carga inicial, esta prueba quita los rótulos flotantes creados por los scripts, cuatro estructuras físicas de orientación (y sus ocho soportes), y los destellos temporales al interactuar. Los puentes y caminos usan turquesa hacia el oeste y ámbar hacia el este. El HUD y los prompts **E** siguen ahí; el servidor sigue controlando la misión y validando las interacciones.
+Esta versión conserva la reducción de instancias de v1.0: se quitaron rótulos flotantes creados por los scripts, cuatro estructuras físicas de orientación y ocho soportes, además de los destellos temporales. En v1.1 el HUD muestra por separado **Luces** y **Balizas**: recoger una esfera debe subir el primer contador; entregarla, el segundo. El HUD y los prompts **E** siguen ahí; el servidor sigue controlando la misión y validando las interacciones.
 
-Es un cambio basado en lo que encontramos en el código, no una mejora de FPS confirmada. No tenemos acceso a tu Roblox Studio para perfilarlo ni para confirmar que recoger, entregar y el contador funcionan en runtime.
+Es una mejora de observabilidad basada en atributos que ya publica el servidor, no una corrección confirmada de la interacción ni del lag. No tenemos acceso a tu Roblox Studio para probarlo o perfilarlo.
 
 ## Abrirlo en Windows
 
 1. Descarga el ZIP y elige **Extraer todo**. No abras el Place desde dentro del ZIP.
 2. Abre Roblox Studio y elige **Archivo → Abrir desde archivo…** (en inglés, **File → Open from File…**).
-3. Abre `IslasCambiantes_Prueba_1.0.rbxlx` desde la carpeta extraída.
+3. Abre `IslasCambiantes_Prueba_1.1.rbxlx` desde la carpeta extraída.
 4. Antes de **Play**, nota si el editor va lento. Luego pulsa **Play** y observa si el tirón dura solo al iniciar o continúa durante la partida.
-5. Sigue el HUD y los caminos de color. Interactúa con **E**: inicia en el tablón, recoge una esfera al oeste y entrégala en una baliza al este. Comprueba si el contador avanza.
+5. Sigue el HUD y los caminos de color. Interactúa con **E**: inicia en el tablón, recoge una esfera al oeste y entrégala en una baliza al este. Tras recoger debe aumentar **Luces**; tras entregar debe aumentar **Balizas**.
 6. Al terminar, pulsa **Stop**.
 
 No publiques la experiencia.

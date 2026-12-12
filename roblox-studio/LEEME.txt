@@ -1,9 +1,9 @@
-ISLAS CAMBIANTES — VERTICAL SLICE 1.0 (DIAGNÓSTICO)
+ISLAS CAMBIANTES — VERTICAL SLICE 1.1 (ESTABILIDAD DEL BUCLE)
 
 ABRIR
 1. Extrae todo el ZIP; no abras el Place dentro del archivo comprimido.
 2. En Roblox Studio, elige Archivo > Abrir desde archivo.
-3. Abre IslasCambiantes_Prueba_1.0.rbxlx.
+3. Abre IslasCambiantes_Prueba_1.1.rbxlx.
 4. Primero observa el editor antes de pulsar Play. Luego pulsa Play y fíjate si el tirón ocurre solo al entrar o si continúa mientras juegas.
 5. Usa E para iniciar junto al tablón. En la expedición, recoge una esfera al oeste y entrégala en una baliza apagada al este.
 
@@ -13,8 +13,10 @@ OBJETIVO
 - Este: entrega la esfera en una baliza apagada.
 - Enciende tres balizas para abrir la salida dorada.
 
-Esta versión de diagnóstico quita rótulos 3D creados por scripts, cuatro estructuras físicas de orientación (con ocho soportes) y efectos Highlight temporales. Los caminos son turquesa hacia las luces y ámbar hacia las balizas. Se mantienen los materiales y colores de las balizas. Es una reducción de trabajo/instancias, no una mejora de FPS confirmada: aquí no se puede medir Roblox Studio. Las versiones anteriores tampoco tenían PointLights.
+Esta versión conserva la reducción de instancias de v1.0 y hace visible el progreso de cada paso: el HUD muestra «Luces» y «Balizas» por separado. Al recoger, debe subir Luces; al entregar en una baliza, debe subir Balizas. Así se puede ver en qué interacción se detiene el flujo sin añadir otra interfaz.
 
-Si notas lag, indica si ocurre (a) solo al abrir el proyecto, (b) solo al pulsar Play, (c) durante toda la partida o (d) en todos esos momentos. Si puedes, comparte una captura de Vista > Performance Stats mientras ocurre y el primer mensaje rojo de Vista > Salida. Anota también si aparecen los prompts E, si recoge/entrega y si el contador avanza.
+No cambia la lógica del servidor ni demuestra una mejora de FPS o una corrección runtime. Las versiones anteriores tampoco tenían PointLights.
+
+Si notas lag, indica si ocurre (a) solo al abrir el proyecto, (b) solo al pulsar Play, (c) durante toda la partida o (d) en todos esos momentos. Si puedes, comparte una captura de Vista > Performance Stats mientras ocurre y el primer mensaje rojo de Vista > Salida. Anota también si aparece E, qué contador cambia después de recoger y entregar, y si se abre la salida tras tres balizas.
 
 No se ha validado el flujo en Roblox Studio. No publiques la experiencia. Las semillas de sesión no se guardan al cerrar la prueba.
