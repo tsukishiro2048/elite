@@ -1,0 +1,22 @@
+ISLAS CAMBIANTES — PROTOTIPO 0.1
+
+ABRIR EL JUEGO
+1. Extrae todo el ZIP a una carpeta fácil de encontrar, por ejemplo Documentos\IslasCambiantes.
+2. Abre Roblox Studio.
+3. En Studio, usa File (Archivo) > Open from File (Abrir desde archivo).
+4. Selecciona IslasCambiantes_Prueba.rbxlx dentro de la carpeta que extrajiste.
+5. Cuando cargue el escenario, pulsa Play para probarlo. Pulsa Stop para terminar.
+
+CÓMO JUGAR
+- Camina hacia las esferas luminosas.
+- Cuando aparezca el aviso, pulsa E para recoger una luz.
+- Reúne las 3 luces. El objetivo es compartido por quienes estén en la partida.
+- Ve al faro y pulsa E para reclamar 5 semillas de prueba.
+- El HUD de la parte superior muestra el progreso.
+
+NOTAS
+- Es una prueba local y no hace falta publicarla.
+- Las semillas no se guardan; al detener y volver a iniciar la prueba, se reinicia la misión.
+- No incluye tienda, compras, DataStore ni teletransporte.
+- La carpeta fuente contiene los scripts editables y el archivo de proyecto. No hace falta abrirlos para jugar.
+- Si Studio muestra un error, abre View > Output y guarda el texto del error para revisarlo.
