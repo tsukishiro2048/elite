@@ -1,4 +1,4 @@
-"""Generate the Rojo/Roda project tree for Islas Cambiantes v0.2."""
+"""Generate the Rojo/Roda project tree for Islas Cambiantes v0.3."""
 
 import json
 from pathlib import Path
@@ -243,7 +243,7 @@ def build_world():
 
 
 project = {
-    "name": "Islas Cambiantes - Vertical Slice 0.2",
+    "name": "Islas Cambiantes - Vertical Slice 0.3",
     "tree": {
         "$className": "DataModel",
         "Workspace": {
@@ -262,18 +262,18 @@ project = {
         },
         "ServerScriptService": {
             "$className": "ServerScriptService",
-            "Main.server.lua": {"$path": "v0.2/Main.server.lua"},
+            "Main.server.lua": {"$path": "v0.3/Main.server.lua"},
             "Services": {
                 "$className": "Folder",
-                "MissionService": {"$path": "v0.2/Services/MissionService.lua"},
-                "ObjectiveService": {"$path": "v0.2/Services/ObjectiveService.lua"},
+                "MissionService": {"$path": "v0.3/Services/MissionService.lua"},
+                "ObjectiveService": {"$path": "v0.3/Services/ObjectiveService.lua"},
             },
         },
         "StarterPlayer": {
             "$className": "StarterPlayer",
             "StarterPlayerScripts": {
                 "$className": "StarterPlayerScripts",
-                "HUD.client.lua": {"$path": "v0.2/HUD.client.lua"},
+                "HUD.client.lua": {"$path": "v0.3/HUD.client.lua"},
             },
         },
     },

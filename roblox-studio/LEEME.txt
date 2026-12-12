@@ -1,10 +1,10 @@
-ISLAS CAMBIANTES — VERTICAL SLICE 0.2
+ISLAS CAMBIANTES — VERTICAL SLICE 0.3
 
 ABRIR EL JUEGO
 1. Extrae todo el ZIP a una carpeta fácil de encontrar, por ejemplo Documentos\IslasCambiantes.
 2. Abre Roblox Studio.
 3. En Studio, usa File (Archivo) > Open from File (Abrir desde archivo).
-4. Selecciona IslasCambiantes_Prueba_0.2.rbxlx dentro de la carpeta extraída.
+4. Selecciona IslasCambiantes_Prueba_0.3.rbxlx dentro de la carpeta extraída.
 5. Espera a que cargue el Place y pulsa Play para probarlo. Pulsa Stop para terminar.
 
 CÓMO JUGAR
@@ -12,13 +12,14 @@ CÓMO JUGAR
 2. En la expedición, recoge una esfera luminosa y entrégala en una baliza apagada.
 3. Repite hasta encender las tres balizas. La misma persona puede hacer todo; también pueden cooperar hasta cuatro.
 4. Cuando se desbloquee la salida, acércate y usa el aviso para extraer.
-5. La expedición da 5 semillas de sesión a cada participante. Usa uno de los portales de regreso para volver al puerto. No se inicia otra misión automáticamente.
+5. La expedición da 5 semillas de sesión a cada participante. Cada persona puede volver al puerto por su cuenta; si quedan otras personas, pueden continuar.
 
 CONTROLES Y NOTAS
 - En teclado se usa E. Roblox muestra su aviso de interacción en pantalla táctil y gamepad.
-- Cualquier participante puede volver al puerto por su cuenta. Si quedan otras personas, ellas pueden continuar; si no queda ninguna, la expedición se cierra.
+- Ahora aparecen avisos breves al recoger luz, encender balizas, desbloquear la salida y reclamar recompensa.
+- Si no llevas una luz al interactuar con una baliza, el HUD explica qué hacer.
 - Abandonar antes de extraer no da la recompensa de esa misión, pero tampoco quita semillas de sesión anteriores.
 - Las semillas solo duran mientras está abierto ese servidor de prueba; no hay DataStore.
-- Esta versión incluye un puerto graybox, una expedición y dos servicios de servidor: MissionService y ObjectiveService.
-- No incluye tienda, Robux, teletransporte entre Places ni publicación pública.
+- El proyecto contiene un puerto graybox, una expedición, MissionService y ObjectiveService.
+- No incluye tienda, Robux, guardado persistente, teletransporte entre Places ni publicación en Roblox.
 - Si Studio muestra un error, abre View > Output y comparte el mensaje rojo completo.
