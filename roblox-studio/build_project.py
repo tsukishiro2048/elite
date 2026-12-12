@@ -1,4 +1,4 @@
-"""Generate the Rojo/Roda project tree for Islas Cambiantes v0.5."""
+"""Generate the Rojo/Roda project tree for Islas Cambiantes v0.6."""
 
 import json
 from pathlib import Path
@@ -57,6 +57,29 @@ def point_light(color, brightness=0.5, reach=16):
             "Shadows": False,
         },
     )
+
+
+def add_signpost(children, name, x, z, color):
+    """Add a low, non-blocking signboard and its two supports."""
+    children[name] = part(
+        name,
+        [8, 2.8, 0.5],
+        [x, 5, z],
+        color,
+        "WoodPlanks",
+        extra={"CanCollide": False, "CanTouch": False},
+        children={"PointLight": point_light(color, 0.6, 12)},
+    )
+    for suffix, offset in (("PosteA", -3), ("PosteB", 3)):
+        post_name = f"{name}_{suffix}"
+        children[post_name] = part(
+            post_name,
+            [0.5, 2.4, 0.5],
+            [x + offset, 3.2, z],
+            [0.42, 0.31, 0.2],
+            "WoodPlanks",
+            extra={"CanCollide": False, "CanTouch": False},
+        )
 
 
 def build_world():
@@ -192,16 +215,22 @@ def build_world():
         ),
     }
 
+    # Large, non-blocking wayfinding signs make the route readable from each island.
+    add_signpost(expedition_children, "SenalLucesCentro", -36, 8, [0.2, 0.78, 0.76])
+    add_signpost(expedition_children, "SenalSantuarioCentro", 36, 8, [1.0, 0.66, 0.28])
+    add_signpost(expedition_children, "SenalCentroLuces", -85, 8, [0.2, 0.78, 0.76])
+    add_signpost(expedition_children, "SenalCentroSantuario", 85, 8, [1.0, 0.66, 0.28])
+
     # Pickups live on the west island; delivery beacons live on the east island.
-    # The minimum-distance assertion prevents the two actions from becoming co-located.
-    fragment_positions = [(-137, 4.1, -20), (-116, 4.1, 0), (-95, 4.1, 20)]
-    beacon_positions = [(95, 7, -20), (116, 7, 0), (137, 7, 20)]
+    # The strict threshold matches the documented minimum separation.
+    fragment_positions = [(-137, 4.5, -20), (-116, 4.5, 0), (-95, 4.5, 20)]
+    beacon_positions = [(95, 8, -20), (116, 8, 0), (137, 8, 20)]
     minimum_distance = min(
         ((fx - bx) ** 2 + (fz - bz) ** 2) ** 0.5
         for fx, _, fz in fragment_positions
         for bx, _, bz in beacon_positions
     )
-    assert minimum_distance >= 150, f"pickup/beacon islands too close: {minimum_distance:.1f} studs"
+    assert minimum_distance > 194, f"pickup/beacon islands too close: {minimum_distance:.1f} studs"
     print(f"Minimum pickup-to-beacon distance: {minimum_distance:.1f} studs")
 
     fragment_folder_children = {}
@@ -210,20 +239,20 @@ def build_world():
     for index, (x, y, z) in enumerate(fragment_positions, start=1):
         expedition_children[f"PedestalLuz_{index}"] = part(
             f"PedestalLuz_{index}",
-            [6, 0.8, 6],
-            [x, 2.4, z],
+            [8, 1, 8],
+            [x, 2.5, z],
             [0.36, 0.43, 0.43],
             "Slate",
         )
         fragment_folder_children[f"Fragmento_{index}"] = part(
             f"Fragmento_{index}",
-            [2.5, 2.5, 2.5],
+            [3, 3, 3],
             [x, y, z],
             [1.0, 0.88, 0.56],
             "Neon",
             extra={"Shape": "Ball", "CanCollide": False, "CanTouch": False},
             children={
-                "PointLight": point_light([1.0, 0.88, 0.56], 1.2, 12),
+                "PointLight": point_light([1.0, 0.88, 0.56], 2.0, 22),
                 "ProximityPrompt": prompt("Recoger", "Fragmento de luz", False, 0.25, 10),
             },
         )
@@ -238,12 +267,12 @@ def build_world():
         )
         beacon_folder_children[f"Baliza_{index}"] = part(
             f"Baliza_{index}",
-            [4, 10, 4],
+            [6, 12, 6],
             [x, y, z],
-            [0.37, 0.47, 0.54],
+            [0.12, 0.52, 0.68],
             "Metal",
             children={
-                "PointLight": point_light([1.0, 0.82, 0.45], 0.35, 14),
+                "PointLight": point_light([0.2, 0.85, 1.0], 1.1, 24),
                 "ProximityPrompt": prompt("Entregar luz", f"Baliza {index}", False, 0.3, 10),
             },
         )
@@ -261,7 +290,7 @@ def build_world():
 
 
 project = {
-    "name": "Islas Cambiantes - Vertical Slice 0.5",
+    "name": "Islas Cambiantes - Vertical Slice 0.6",
     "tree": {
         "$className": "DataModel",
         "Workspace": {
@@ -280,18 +309,18 @@ project = {
         },
         "ServerScriptService": {
             "$className": "ServerScriptService",
-            "Main.server.lua": {"$path": "v0.5/Main.server.lua"},
+            "Main.server.lua": {"$path": "v0.6/Main.server.lua"},
             "Services": {
                 "$className": "Folder",
-                "MissionService": {"$path": "v0.5/Services/MissionService.lua"},
-                "ObjectiveService": {"$path": "v0.5/Services/ObjectiveService.lua"},
+                "MissionService": {"$path": "v0.6/Services/MissionService.lua"},
+                "ObjectiveService": {"$path": "v0.6/Services/ObjectiveService.lua"},
             },
         },
         "StarterPlayer": {
             "$className": "StarterPlayer",
             "StarterPlayerScripts": {
                 "$className": "StarterPlayerScripts",
-                "HUD.client.lua": {"$path": "v0.5/HUD.client.lua"},
+                "HUD.client.lua": {"$path": "v0.6/HUD.client.lua"},
             },
         },
     },

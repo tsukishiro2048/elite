@@ -1,38 +1,37 @@
 # Primera sesión en Roblox Studio — Islas Cambiantes
 
-No necesitas haber jugado Roblox ni saber programar para probar el juego. El modo de trabajo acordado es recibir un **ZIP con un Place listo para abrir**, probarlo en Roblox Studio y contarme qué pasó o qué te gustaría cambiar.
+No necesitas saber programar. El ZIP contiene un Place listo para abrir; no tienes que copiar ni pegar código.
 
-## Esta versión: vertical slice 0.5
+## Versión 0.6: cómo orientarte
 
-La misión ahora tiene **tres islas distintas** conectadas por puentes:
+La expedición tiene tres islas conectadas por puentes de madera:
 
-- La **isla central** es el punto de inicio y regreso.
-- Al **oeste** está la isla de luces, con los fragmentos que debes recoger.
-- Al **este** está el santuario, con las balizas donde debes entregar esos fragmentos.
+- **Centro:** donde apareces al iniciar la expedición.
+- **Oeste:** isla de luces; recoge aquí las esferas brillantes.
+- **Este:** santuario; entrega cada esfera en una baliza apagada.
 
-El contrato **Reavivar los faros** es: camina al oeste y recoge una esfera marcada **LUZ · RECOGER**; luego cruza de vuelta por el centro y sigue al este hasta una estructura marcada **BALIZA · APAGADA**. Repite hasta encender las tres y usa la salida del santuario. La distancia mínima entre cualquier esfera y cualquier baliza supera los 194 studs: ya no están en la misma isla ni en el mismo sitio.
+La barra de rumbo del HUD y los letreros de los puentes te indican qué camino seguir. Si el HUD dice **Luz en mano: No**, ve al oeste a recoger una esfera. Si estás en el santuario del este sin luz, vuelve por el puente al centro y desde allí cruza el puente oeste. Cuando lleves una luz, regresa al centro y cruza el puente este para entregarla. Repite hasta encender las tres balizas.
 
-Se puede completar en solitario o con hasta cuatro participantes. Cada persona puede volver al puerto por su cuenta y las demás pueden continuar. Al completar, cada participante recibe cinco semillas de sesión. No se guardan al cerrar la prueba.
+**Una interacción no disponible ya no debería mostrar el botón de entrega:** el aviso `E · Entregar luz` aparece solo si tú llevas una esfera. El servidor vuelve a comprobar el estado antes de aceptar una acción.
 
-El Place también muestra rótulos flotantes con el nombre de cada isla y el estado de los objetivos. El generador del mapa incluye una comprobación de distancia para prevenir que recogida y entrega vuelvan a quedar juntas.
+El contador indica cuántas balizas ya encendiste; por ejemplo, **1 / 3** significa que una entrega se completó y todavía quedan dos. La salida dorada se habilita al encender las tres. La prueba permite entre una y cuatro personas; las semillas son temporales y no se guardan al cerrar Studio.
 
 ## Abrirlo en Windows
 
-1. Descarga el ZIP y en el Explorador de archivos de Windows selecciona **Extraer todo**. No abras el Place desde dentro del ZIP.
-2. Abre Roblox Studio e inicia sesión si te lo solicita.
-3. En Studio, elige **File → Open from File…** (en español puede aparecer como **Archivo → Abrir desde archivo…**).
-4. Selecciona `IslasCambiantes_Prueba_0.5.rbxlx` dentro de la carpeta extraída. Comprueba el **0.5** del nombre para no abrir una versión anterior.
-5. Pulsa **Play**. Camina al puente oeste para recoger, y luego cruza el centro hacia el puente este para entregar. En teclado se usa **E**; Roblox muestra el botón apropiado para pantalla táctil o gamepad.
-6. Cuando termines, pulsa **Stop**.
+1. Descarga el ZIP y elige **Extraer todo** en el Explorador de archivos. No abras el Place desde dentro del ZIP.
+2. Abre Roblox Studio.
+3. Elige **Archivo → Abrir desde archivo…** (en inglés, **File → Open from File…**).
+4. Abre `IslasCambiantes_Prueba_0.6.rbxlx` desde la carpeta extraída. Comprueba el **0.6** del nombre.
+5. Pulsa **Play**. Sigue el rumbo del HUD, los letreros y los puentes; la tecla de interacción es **E**.
+6. Al terminar, pulsa **Stop**.
 
-No publiques la experiencia. Para esta prueba no necesitas cambiar ninguna configuración de Roblox.
+No publiques la experiencia ni cambies la configuración de Roblox para esta prueba.
 
 ## Si algo falla
 
-- **No abre el archivo:** extrae el ZIP y elige el `.rbxlx`, no el `.zip` ni uno de los `.lua`.
-- **Ves recogida y entrega juntas:** confirma que abriste `IslasCambiantes_Prueba_0.5.rbxlx`. En Explorer, los fragmentos están bajo `Workspace > IslasCambiantesPrototype > Expedicion > Fragmentos` y las balizas bajo `... > Balizas`.
-- **Una baliza no se activa:** recoge una esfera primero; el HUD explica el requisito.
-- **La salida sigue bloqueada:** comprueba que el contador marque tres balizas encendidas.
-- **Studio muestra un error:** abre **View → Output** (Vista → Salida) y comparte aquí el primer mensaje rojo completo.
+- **Ves `E · Entregar luz` cuando el HUD dice `Luz en mano: No`:** detén la prueba y confirma que abriste `IslasCambiantes_Prueba_0.6.rbxlx`, no el archivo 0.5. En la versión nueva el cliente oculta ese prompt cuando no llevas una luz. Si ocurre otra vez, envíame una captura.
+- **El contador marca 1 / 3 y no llevas una luz:** ya encendiste una baliza; sigue el rumbo oeste para recoger la siguiente esfera.
+- **Estás en el santuario y no sabes cómo volver:** sigue el letrero hacia el centro; cruza ese puente y toma el puente oeste.
+- **Studio muestra un error:** abre **Vista → Salida** (**View → Output**) y comparte el primer mensaje rojo completo.
 
-El diseño completo está en [Islas Cambiantes — Diseño, arquitectura e ingeniería](ISLAS_CAMBIANTES_ROBLOX.md).
+No he ejecutado esta versión dentro de Roblox Studio; el ZIP necesita esa prueba real. El diseño general está en [Islas Cambiantes — Diseño, arquitectura e ingeniería](ISLAS_CAMBIANTES_ROBLOX.md).

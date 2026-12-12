@@ -1,31 +1,22 @@
-ISLAS CAMBIANTES — VERTICAL SLICE 0.5
+ISLAS CAMBIANTES — VERTICAL SLICE 0.6
 
-ABRIR EL JUEGO
-1. Extrae todo el ZIP a una carpeta fácil de encontrar, por ejemplo Documentos\IslasCambiantes.
-2. Abre Roblox Studio.
-3. En Studio, usa File (Archivo) > Open from File (Abrir desde archivo).
-4. Selecciona IslasCambiantes_Prueba_0.5.rbxlx dentro de la carpeta extraída.
-5. Espera a que cargue el Place y pulsa Play para probarlo. Pulsa Stop para terminar.
+ABRIR
+1. Extrae todo el ZIP; no abras el Place dentro del archivo comprimido.
+2. En Roblox Studio, elige Archivo > Abrir desde archivo.
+3. Abre IslasCambiantes_Prueba_0.6.rbxlx (comprueba el 0.6).
+4. Pulsa Play y sigue los letreros y el rumbo del HUD. Para interactuar, usa E.
 
-CÓMO JUGAR
-1. Apareces en la isla central de la expedición.
-2. Cruza el puente hacia el oeste hasta “ISLA DE LUCES · OESTE”. Allí están las esferas marcadas “LUZ · RECOGER”.
-3. Después de recoger una luz, cruza de regreso por la isla central y toma el puente del este hacia “SANTUARIO DE BALIZAS · ESTE”.
-4. Entrega la luz en una estructura marcada “BALIZA · APAGADA”. Repite hasta encender las tres.
-5. Cuando el santuario indique “SALIDA · EXTRAER”, usa la puerta. Cada participante recibe 5 semillas de sesión.
+RUTA DE LA MISIÓN
+- Centro: punto de inicio.
+- Oeste: recoge una esfera brillante.
+- Este: entrega esa esfera en una baliza apagada.
+- Sin luz en el santuario: vuelve al centro y cruza el puente oeste.
+- Con luz: vuelve al centro y cruza el puente este.
+- Enciende tres balizas para abrir la salida dorada.
 
-QUÉ CAMBIÓ
-- Recogida y entrega están en islas físicamente distintas, conectadas por dos puentes.
-- El centro es una tercera isla de inicio; el puerto sigue siendo otra zona separada.
-- La distancia mínima entre cualquier esfera y cualquier baliza es de más de 194 studs.
-- Rótulos flotantes identifican la isla occidental de luces, el santuario oriental, cada esfera, cada baliza y la salida.
-- El generador comprueba las distancias para evitar que recogida y entrega vuelvan a quedar juntas.
+El prompt E · Entregar luz solo debe aparecer para quien lleva una esfera. El servidor también verifica la condición.
 
-CONTROLES Y NOTAS
-- En teclado se usa E. Roblox muestra el aviso apropiado en pantalla táctil y gamepad.
-- Puedes completar la misión en solitario o con hasta cuatro personas.
-- Cada participante puede volver al puerto por su cuenta; si quedan otras personas, pueden continuar.
-- Abandonar antes de extraer no da la recompensa de esa misión ni quita semillas de sesión anteriores.
-- Las semillas solo duran mientras está abierto ese servidor de prueba; no hay DataStore.
-- No incluye tienda, Robux, guardado persistente, teletransporte entre Places ni publicación en Roblox.
-- Si Studio muestra un error, abre View > Output y comparte el mensaje rojo completo.
+NOTAS
+- 1 / 3 significa que una baliza ya está encendida; todavía quedan dos.
+- El Place aún no se ha ejecutado en Roblox Studio. No publiques la experiencia.
+- Semillas de sesión: temporales, no se guardan después de cerrar la prueba.

@@ -1,5 +1,5 @@
 {
-  "name": "Islas Cambiantes - Vertical Slice 0.5",
+  "name": "Islas Cambiantes - Vertical Slice 0.6",
   "tree": {
     "$className": "DataModel",
     "Workspace": {
@@ -783,6 +783,370 @@
               }
             }
           },
+          "SenalLucesCentro": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": false,
+              "Material": "WoodPlanks",
+              "Color": [
+                0.2,
+                0.78,
+                0.76
+              ],
+              "Position": [
+                -36,
+                5,
+                8
+              ],
+              "Size": [
+                8,
+                2.8,
+                0.5
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth",
+              "CanTouch": false
+            },
+            "PointLight": {
+              "$className": "PointLight",
+              "$properties": {
+                "Color": [
+                  0.2,
+                  0.78,
+                  0.76
+                ],
+                "Brightness": 0.6,
+                "Range": 12,
+                "Shadows": false
+              }
+            }
+          },
+          "SenalLucesCentro_PosteA": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": false,
+              "Material": "WoodPlanks",
+              "Color": [
+                0.42,
+                0.31,
+                0.2
+              ],
+              "Position": [
+                -39,
+                3.2,
+                8
+              ],
+              "Size": [
+                0.5,
+                2.4,
+                0.5
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth",
+              "CanTouch": false
+            }
+          },
+          "SenalLucesCentro_PosteB": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": false,
+              "Material": "WoodPlanks",
+              "Color": [
+                0.42,
+                0.31,
+                0.2
+              ],
+              "Position": [
+                -33,
+                3.2,
+                8
+              ],
+              "Size": [
+                0.5,
+                2.4,
+                0.5
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth",
+              "CanTouch": false
+            }
+          },
+          "SenalSantuarioCentro": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": false,
+              "Material": "WoodPlanks",
+              "Color": [
+                1.0,
+                0.66,
+                0.28
+              ],
+              "Position": [
+                36,
+                5,
+                8
+              ],
+              "Size": [
+                8,
+                2.8,
+                0.5
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth",
+              "CanTouch": false
+            },
+            "PointLight": {
+              "$className": "PointLight",
+              "$properties": {
+                "Color": [
+                  1.0,
+                  0.66,
+                  0.28
+                ],
+                "Brightness": 0.6,
+                "Range": 12,
+                "Shadows": false
+              }
+            }
+          },
+          "SenalSantuarioCentro_PosteA": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": false,
+              "Material": "WoodPlanks",
+              "Color": [
+                0.42,
+                0.31,
+                0.2
+              ],
+              "Position": [
+                33,
+                3.2,
+                8
+              ],
+              "Size": [
+                0.5,
+                2.4,
+                0.5
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth",
+              "CanTouch": false
+            }
+          },
+          "SenalSantuarioCentro_PosteB": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": false,
+              "Material": "WoodPlanks",
+              "Color": [
+                0.42,
+                0.31,
+                0.2
+              ],
+              "Position": [
+                39,
+                3.2,
+                8
+              ],
+              "Size": [
+                0.5,
+                2.4,
+                0.5
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth",
+              "CanTouch": false
+            }
+          },
+          "SenalCentroLuces": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": false,
+              "Material": "WoodPlanks",
+              "Color": [
+                0.2,
+                0.78,
+                0.76
+              ],
+              "Position": [
+                -85,
+                5,
+                8
+              ],
+              "Size": [
+                8,
+                2.8,
+                0.5
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth",
+              "CanTouch": false
+            },
+            "PointLight": {
+              "$className": "PointLight",
+              "$properties": {
+                "Color": [
+                  0.2,
+                  0.78,
+                  0.76
+                ],
+                "Brightness": 0.6,
+                "Range": 12,
+                "Shadows": false
+              }
+            }
+          },
+          "SenalCentroLuces_PosteA": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": false,
+              "Material": "WoodPlanks",
+              "Color": [
+                0.42,
+                0.31,
+                0.2
+              ],
+              "Position": [
+                -88,
+                3.2,
+                8
+              ],
+              "Size": [
+                0.5,
+                2.4,
+                0.5
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth",
+              "CanTouch": false
+            }
+          },
+          "SenalCentroLuces_PosteB": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": false,
+              "Material": "WoodPlanks",
+              "Color": [
+                0.42,
+                0.31,
+                0.2
+              ],
+              "Position": [
+                -82,
+                3.2,
+                8
+              ],
+              "Size": [
+                0.5,
+                2.4,
+                0.5
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth",
+              "CanTouch": false
+            }
+          },
+          "SenalCentroSantuario": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": false,
+              "Material": "WoodPlanks",
+              "Color": [
+                1.0,
+                0.66,
+                0.28
+              ],
+              "Position": [
+                85,
+                5,
+                8
+              ],
+              "Size": [
+                8,
+                2.8,
+                0.5
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth",
+              "CanTouch": false
+            },
+            "PointLight": {
+              "$className": "PointLight",
+              "$properties": {
+                "Color": [
+                  1.0,
+                  0.66,
+                  0.28
+                ],
+                "Brightness": 0.6,
+                "Range": 12,
+                "Shadows": false
+              }
+            }
+          },
+          "SenalCentroSantuario_PosteA": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": false,
+              "Material": "WoodPlanks",
+              "Color": [
+                0.42,
+                0.31,
+                0.2
+              ],
+              "Position": [
+                82,
+                3.2,
+                8
+              ],
+              "Size": [
+                0.5,
+                2.4,
+                0.5
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth",
+              "CanTouch": false
+            }
+          },
+          "SenalCentroSantuario_PosteB": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": false,
+              "Material": "WoodPlanks",
+              "Color": [
+                0.42,
+                0.31,
+                0.2
+              ],
+              "Position": [
+                88,
+                3.2,
+                8
+              ],
+              "Size": [
+                0.5,
+                2.4,
+                0.5
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth",
+              "CanTouch": false
+            }
+          },
           "PedestalLuz_1": {
             "$className": "Part",
             "$properties": {
@@ -796,13 +1160,13 @@
               ],
               "Position": [
                 -137,
-                2.4,
+                2.5,
                 -20
               ],
               "Size": [
-                6,
-                0.8,
-                6
+                8,
+                1,
+                8
               ],
               "TopSurface": "Smooth",
               "BottomSurface": "Smooth"
@@ -821,13 +1185,13 @@
               ],
               "Position": [
                 -116,
-                2.4,
+                2.5,
                 0
               ],
               "Size": [
-                6,
-                0.8,
-                6
+                8,
+                1,
+                8
               ],
               "TopSurface": "Smooth",
               "BottomSurface": "Smooth"
@@ -846,13 +1210,13 @@
               ],
               "Position": [
                 -95,
-                2.4,
+                2.5,
                 20
               ],
               "Size": [
-                6,
-                0.8,
-                6
+                8,
+                1,
+                8
               ],
               "TopSurface": "Smooth",
               "BottomSurface": "Smooth"
@@ -948,13 +1312,13 @@
                 ],
                 "Position": [
                   -137,
-                  4.1,
+                  4.5,
                   -20
                 ],
                 "Size": [
-                  2.5,
-                  2.5,
-                  2.5
+                  3,
+                  3,
+                  3
                 ],
                 "TopSurface": "Smooth",
                 "BottomSurface": "Smooth",
@@ -969,8 +1333,8 @@
                     0.88,
                     0.56
                   ],
-                  "Brightness": 1.2,
-                  "Range": 12,
+                  "Brightness": 2.0,
+                  "Range": 22,
                   "Shadows": false
                 }
               },
@@ -1001,13 +1365,13 @@
                 ],
                 "Position": [
                   -116,
-                  4.1,
+                  4.5,
                   0
                 ],
                 "Size": [
-                  2.5,
-                  2.5,
-                  2.5
+                  3,
+                  3,
+                  3
                 ],
                 "TopSurface": "Smooth",
                 "BottomSurface": "Smooth",
@@ -1022,8 +1386,8 @@
                     0.88,
                     0.56
                   ],
-                  "Brightness": 1.2,
-                  "Range": 12,
+                  "Brightness": 2.0,
+                  "Range": 22,
                   "Shadows": false
                 }
               },
@@ -1054,13 +1418,13 @@
                 ],
                 "Position": [
                   -95,
-                  4.1,
+                  4.5,
                   20
                 ],
                 "Size": [
-                  2.5,
-                  2.5,
-                  2.5
+                  3,
+                  3,
+                  3
                 ],
                 "TopSurface": "Smooth",
                 "BottomSurface": "Smooth",
@@ -1075,8 +1439,8 @@
                     0.88,
                     0.56
                   ],
-                  "Brightness": 1.2,
-                  "Range": 12,
+                  "Brightness": 2.0,
+                  "Range": 22,
                   "Shadows": false
                 }
               },
@@ -1104,19 +1468,19 @@
                 "CanCollide": true,
                 "Material": "Metal",
                 "Color": [
-                  0.37,
-                  0.47,
-                  0.54
+                  0.12,
+                  0.52,
+                  0.68
                 ],
                 "Position": [
                   95,
-                  7,
+                  8,
                   -20
                 ],
                 "Size": [
-                  4,
-                  10,
-                  4
+                  6,
+                  12,
+                  6
                 ],
                 "TopSurface": "Smooth",
                 "BottomSurface": "Smooth"
@@ -1125,12 +1489,12 @@
                 "$className": "PointLight",
                 "$properties": {
                   "Color": [
-                    1.0,
-                    0.82,
-                    0.45
+                    0.2,
+                    0.85,
+                    1.0
                   ],
-                  "Brightness": 0.35,
-                  "Range": 14,
+                  "Brightness": 1.1,
+                  "Range": 24,
                   "Shadows": false
                 }
               },
@@ -1155,19 +1519,19 @@
                 "CanCollide": true,
                 "Material": "Metal",
                 "Color": [
-                  0.37,
-                  0.47,
-                  0.54
+                  0.12,
+                  0.52,
+                  0.68
                 ],
                 "Position": [
                   116,
-                  7,
+                  8,
                   0
                 ],
                 "Size": [
-                  4,
-                  10,
-                  4
+                  6,
+                  12,
+                  6
                 ],
                 "TopSurface": "Smooth",
                 "BottomSurface": "Smooth"
@@ -1176,12 +1540,12 @@
                 "$className": "PointLight",
                 "$properties": {
                   "Color": [
-                    1.0,
-                    0.82,
-                    0.45
+                    0.2,
+                    0.85,
+                    1.0
                   ],
-                  "Brightness": 0.35,
-                  "Range": 14,
+                  "Brightness": 1.1,
+                  "Range": 24,
                   "Shadows": false
                 }
               },
@@ -1206,19 +1570,19 @@
                 "CanCollide": true,
                 "Material": "Metal",
                 "Color": [
-                  0.37,
-                  0.47,
-                  0.54
+                  0.12,
+                  0.52,
+                  0.68
                 ],
                 "Position": [
                   137,
-                  7,
+                  8,
                   20
                 ],
                 "Size": [
-                  4,
-                  10,
-                  4
+                  6,
+                  12,
+                  6
                 ],
                 "TopSurface": "Smooth",
                 "BottomSurface": "Smooth"
@@ -1227,12 +1591,12 @@
                 "$className": "PointLight",
                 "$properties": {
                   "Color": [
-                    1.0,
-                    0.82,
-                    0.45
+                    0.2,
+                    0.85,
+                    1.0
                   ],
-                  "Brightness": 0.35,
-                  "Range": 14,
+                  "Brightness": 1.1,
+                  "Range": 24,
                   "Shadows": false
                 }
               },
@@ -1274,15 +1638,15 @@
     "ServerScriptService": {
       "$className": "ServerScriptService",
       "Main.server.lua": {
-        "$path": "v0.5/Main.server.lua"
+        "$path": "v0.6/Main.server.lua"
       },
       "Services": {
         "$className": "Folder",
         "MissionService": {
-          "$path": "v0.5/Services/MissionService.lua"
+          "$path": "v0.6/Services/MissionService.lua"
         },
         "ObjectiveService": {
-          "$path": "v0.5/Services/ObjectiveService.lua"
+          "$path": "v0.6/Services/ObjectiveService.lua"
         }
       }
     },
@@ -1291,7 +1655,7 @@
       "StarterPlayerScripts": {
         "$className": "StarterPlayerScripts",
         "HUD.client.lua": {
-          "$path": "v0.5/HUD.client.lua"
+          "$path": "v0.6/HUD.client.lua"
         }
       }
     }
