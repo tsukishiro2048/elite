@@ -1,4 +1,4 @@
-"""Generate the Rojo/Roda project tree for Islas Cambiantes v0.4."""
+"""Generate the Rojo/Roda project tree for Islas Cambiantes v0.5."""
 
 import json
 from pathlib import Path
@@ -62,12 +62,12 @@ def point_light(color, brightness=0.5, reach=16):
 def build_world():
     port_children = {
         "IslaPuerto": part(
-            "IslaPuerto", [72, 4, 72], [-180, 0, 0], [0.36, 0.52, 0.48], "Grass"
+            "IslaPuerto", [72, 4, 72], [-320, 0, 0], [0.36, 0.52, 0.48], "Grass"
         ),
         "PasarelaPuerto": part(
             "PasarelaPuerto",
             [10, 0.28, 38],
-            [-180, 2.14, 2],
+            [-320, 2.14, 2],
             [0.51, 0.39, 0.26],
             "WoodPlanks",
         ),
@@ -79,14 +79,14 @@ def build_world():
                 "Duration": 0,
                 "Material": "Neon",
                 "Color": [0.36, 0.79, 0.76],
-                "Position": [-180, 2.6, 25],
+                "Position": [-320, 2.6, 25],
                 "Size": [8, 1, 8],
             },
         ),
         "TablonContratos": part(
             "TablonContratos",
             [5, 8, 2],
-            [-180, 6, -17],
+            [-320, 6, -17],
             [0.57, 0.43, 0.28],
             "WoodPlanks",
             children={
@@ -97,7 +97,7 @@ def build_world():
         "FaroDelPuerto": part(
             "FaroDelPuerto",
             [3, 10, 3],
-            [-207, 7, 0],
+            [-347, 7, 0],
             [0.36, 0.57, 0.61],
             "Metal",
             children={
@@ -107,65 +107,67 @@ def build_world():
         "BancoPuerto": part(
             "BancoPuerto",
             [10, 1, 2],
-            [-162, 2.8, 20],
+            [-302, 2.8, 20],
             [0.48, 0.37, 0.25],
             "WoodPlanks",
         ),
     }
 
     expedition_children = {
-        "IslaExpedicion": part(
-            "IslaExpedicion", [160, 4, 160], [0, 0, 0], [0.34, 0.5, 0.42], "Grass"
+        "IslaInicio": part(
+            "IslaInicio", [90, 4, 90], [0, 0, 0], [0.34, 0.5, 0.42], "Grass"
         ),
-        "CaminoPrincipal": part(
-            "CaminoPrincipal",
-            [8, 0.28, 132],
-            [0, 2.14, 0],
-            [0.52, 0.42, 0.3],
-            "WoodPlanks",
+        "IslaFragmentos": part(
+            "IslaFragmentos", [72, 4, 72], [-116, 0, 0], [0.36, 0.54, 0.49], "Grass"
         ),
-        "CaminoLuzOeste": part(
-            "CaminoLuzOeste",
-            [58, 0.28, 5],
-            [-27, 2.14, 40],
-            [0.52, 0.42, 0.3],
-            "WoodPlanks",
+        "SantuarioBalizas": part(
+            "SantuarioBalizas", [72, 4, 72], [116, 0, 0], [0.34, 0.47, 0.52], "Slate"
         ),
-        "CaminoLuzEste": part(
-            "CaminoLuzEste",
-            [58, 0.28, 5],
-            [27, 2.14, 10],
-            [0.52, 0.42, 0.3],
-            "WoodPlanks",
+        "CaminoInicio": part(
+            "CaminoInicio", [8, 0.28, 52], [0, 2.14, 0], [0.52, 0.42, 0.3], "WoodPlanks"
+        ),
+        "PuenteHaciaLuces": part(
+            "PuenteHaciaLuces", [48, 0.28, 8], [-62, 2.14, 0], [0.52, 0.42, 0.3], "WoodPlanks"
+        ),
+        "RielLucesNorte": part(
+            "RielLucesNorte", [48, 2, 1], [-62, 3.1, -4.5], [0.4, 0.32, 0.24], "WoodPlanks"
+        ),
+        "RielLucesSur": part(
+            "RielLucesSur", [48, 2, 1], [-62, 3.1, 4.5], [0.4, 0.32, 0.24], "WoodPlanks"
+        ),
+        "PuenteHaciaBalizas": part(
+            "PuenteHaciaBalizas", [48, 0.28, 8], [62, 2.14, 0], [0.52, 0.42, 0.3], "WoodPlanks"
+        ),
+        "RielBalizasNorte": part(
+            "RielBalizasNorte", [48, 2, 1], [62, 3.1, -4.5], [0.4, 0.32, 0.24], "WoodPlanks"
+        ),
+        "RielBalizasSur": part(
+            "RielBalizasSur", [48, 2, 1], [62, 3.1, 4.5], [0.4, 0.32, 0.24], "WoodPlanks"
+        ),
+        "CaminoFragmentos": part(
+            "CaminoFragmentos", [6, 0.28, 56], [-116, 2.14, 0], [0.52, 0.42, 0.3], "WoodPlanks"
+        ),
+        "CaminoFragmentoOeste": part(
+            "CaminoFragmentoOeste", [30, 0.28, 5], [-131, 2.14, -20], [0.52, 0.42, 0.3], "WoodPlanks"
+        ),
+        "CaminoFragmentoEste": part(
+            "CaminoFragmentoEste", [30, 0.28, 5], [-101, 2.14, 20], [0.52, 0.42, 0.3], "WoodPlanks"
+        ),
+        "CaminoBalizas": part(
+            "CaminoBalizas", [6, 0.28, 56], [116, 2.14, 0], [0.52, 0.42, 0.3], "WoodPlanks"
         ),
         "CaminoBalizaOeste": part(
-            "CaminoBalizaOeste",
-            [50, 0.28, 5],
-            [-22, 2.14, -20],
-            [0.52, 0.42, 0.3],
-            "WoodPlanks",
+            "CaminoBalizaOeste", [30, 0.28, 5], [101, 2.14, -20], [0.52, 0.42, 0.3], "WoodPlanks"
         ),
         "CaminoBalizaEste": part(
-            "CaminoBalizaEste",
-            [48, 0.28, 5],
-            [22, 2.14, -30],
-            [0.52, 0.42, 0.3],
-            "WoodPlanks",
+            "CaminoBalizaEste", [30, 0.28, 5], [131, 2.14, 20], [0.52, 0.42, 0.3], "WoodPlanks"
         ),
         "PuntoDeAparicion": part(
-            "PuntoDeAparicion",
-            [2, 1, 2],
-            [0, 3, 66],
-            [0.36, 0.79, 0.76],
-            "Neon",
+            "PuntoDeAparicion", [2, 1, 2], [0, 3, 0], [0.36, 0.79, 0.76], "Neon",
             extra={"Transparency": 1, "CanCollide": False, "CanQuery": False},
         ),
         "PortalRetorno": part(
-            "PortalRetorno",
-            [6, 10, 3],
-            [0, 7, 74],
-            [0.25, 0.76, 0.78],
-            "Neon",
+            "PortalRetorno", [6, 10, 3], [0, 7, 34], [0.25, 0.76, 0.78], "Neon",
             extra={"CanCollide": False},
             children={
                 "PointLight": point_light([0.3, 0.9, 0.95], 0.8, 18),
@@ -173,11 +175,7 @@ def build_world():
             },
         ),
         "Salida": part(
-            "Salida",
-            [6, 10, 3],
-            [0, 7, -73],
-            [1.0, 0.78, 0.4],
-            "Neon",
+            "Salida", [6, 10, 3], [116, 7, -27], [1.0, 0.78, 0.4], "Neon",
             extra={"CanCollide": False},
             children={
                 "PointLight": point_light([1.0, 0.72, 0.28], 0.35, 20),
@@ -185,11 +183,7 @@ def build_world():
             },
         ),
         "PortalRetornoSalida": part(
-            "PortalRetornoSalida",
-            [6, 10, 3],
-            [9, 7, -73],
-            [0.25, 0.76, 0.78],
-            "Neon",
+            "PortalRetornoSalida", [6, 10, 3], [124, 7, -27], [0.25, 0.76, 0.78], "Neon",
             extra={"CanCollide": False},
             children={
                 "PointLight": point_light([0.3, 0.9, 0.95], 0.6, 16),
@@ -198,16 +192,16 @@ def build_world():
         ),
     }
 
-    # Keep every pickup clearly away from every delivery beacon. This is an
-    # explicit regression guard for the reported "pick up and deliver here" feel.
-    fragment_positions = [(-55, 4.1, 40), (55, 4.1, 10), (0, 4.1, -55)]
-    beacon_positions = [(-45, 7, -20), (45, 7, -30), (0, 7, 5)]
+    # Pickups live on the west island; delivery beacons live on the east island.
+    # The minimum-distance assertion prevents the two actions from becoming co-located.
+    fragment_positions = [(-137, 4.1, -20), (-116, 4.1, 0), (-95, 4.1, 20)]
+    beacon_positions = [(95, 7, -20), (116, 7, 0), (137, 7, 20)]
     minimum_distance = min(
         ((fx - bx) ** 2 + (fz - bz) ** 2) ** 0.5
         for fx, _, fz in fragment_positions
         for bx, _, bz in beacon_positions
     )
-    assert minimum_distance >= 35, f"pickup/beacon locations too close: {minimum_distance:.1f} studs"
+    assert minimum_distance >= 150, f"pickup/beacon islands too close: {minimum_distance:.1f} studs"
     print(f"Minimum pickup-to-beacon distance: {minimum_distance:.1f} studs")
 
     fragment_folder_children = {}
@@ -267,7 +261,7 @@ def build_world():
 
 
 project = {
-    "name": "Islas Cambiantes - Vertical Slice 0.4",
+    "name": "Islas Cambiantes - Vertical Slice 0.5",
     "tree": {
         "$className": "DataModel",
         "Workspace": {
@@ -286,18 +280,18 @@ project = {
         },
         "ServerScriptService": {
             "$className": "ServerScriptService",
-            "Main.server.lua": {"$path": "v0.4/Main.server.lua"},
+            "Main.server.lua": {"$path": "v0.5/Main.server.lua"},
             "Services": {
                 "$className": "Folder",
-                "MissionService": {"$path": "v0.4/Services/MissionService.lua"},
-                "ObjectiveService": {"$path": "v0.4/Services/ObjectiveService.lua"},
+                "MissionService": {"$path": "v0.5/Services/MissionService.lua"},
+                "ObjectiveService": {"$path": "v0.5/Services/ObjectiveService.lua"},
             },
         },
         "StarterPlayer": {
             "$className": "StarterPlayer",
             "StarterPlayerScripts": {
                 "$className": "StarterPlayerScripts",
-                "HUD.client.lua": {"$path": "v0.4/HUD.client.lua"},
+                "HUD.client.lua": {"$path": "v0.5/HUD.client.lua"},
             },
         },
     },

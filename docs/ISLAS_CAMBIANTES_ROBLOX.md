@@ -1,6 +1,6 @@
 # Islas Cambiantes — Diseño, arquitectura e ingeniería para Roblox
 
-**Estado:** vertical slice local 0.4; incluye un puerto graybox, una expedición jugable, servicios separados, confirmaciones y señales espaciales. Falta probarlo en Roblox Studio.
+**Estado:** vertical slice local 0.5; incluye un puerto graybox y una expedición jugable en tres islas conectadas, con servicios de servidor y señales espaciales. Falta probarlo en Roblox Studio.
 
 **Plataforma:** Roblox Experience, móvil primero; PC y gamepad compatibles.
 
@@ -10,7 +10,7 @@
 
 **Primera vez en Studio:** sigue la [guía para principiantes](PRIMEROS_PASOS_ROBLOX_STUDIO.md). El flujo acordado es entregar cada iteración en un ZIP que se abre localmente en Roblox Studio.
 
-> La versión 0.4 es un Place local de prueba; no se ha ejecutado aún dentro de Roblox Studio, no incluye persistencia o compras y no está publicada como experiencia de Roblox. La arquitectura posterior descrita aquí sigue siendo propuesta.
+> La versión 0.5 es un Place local de prueba; no se ha ejecutado aún dentro de Roblox Studio, no incluye persistencia o compras y no está publicada como experiencia de Roblox. La arquitectura posterior descrita aquí sigue siendo propuesta.
 
 ---
 
@@ -477,6 +477,6 @@ Primera ronda cualitativa con grupos pequeños: ¿entienden el objetivo?, ¿se c
 - Sin editor abierto ni chat libre creado por jugadores en el lanzamiento.
 - Prototipo primero en un Place; separar Puerto y Expedición en Places distintos cuando el bucle y el grupo estén probados.
 
-**Implementado en la vertical slice 0.4:** el graybox del Puerto de Bruma y la expedición; `MissionService` gestiona inicio, estado, grupo, retorno individual y recompensa de sesión; `ObjectiveService` valida recolección y entrega de luces. Las ubicaciones de recogida y entrega están separadas por más de 41 studs, hay rótulos espaciales distintos y el generador comprueba que no vuelvan a solaparse. No se añadió persistencia ni tienda.
+**Implementado en la vertical slice 0.5:** el puerto, la isla central y dos islas separadas —luces al oeste y santuario al este— conectadas por puentes. `MissionService` gestiona inicio, estado, grupo, retorno individual y recompensa de sesión; `ObjectiveService` valida recogida y entrega en servidor. Los objetivos están separados por más de 194 studs, tienen rótulos distintos y el generador impide que vuelvan a co-localizarse. No se añadió persistencia ni tienda.
 
-**Siguiente paso:** abrir el ZIP en Roblox Studio y validar el flujo con 1 y 2–4 clientes, especialmente la distancia entre cada luz y las balizas y la actualización de los rótulos. Aún falta observar una sesión real en Studio.
+**Siguiente paso:** abrir el ZIP 0.5 en Roblox Studio y verificar que se distinguen las tres islas, los puentes y los rótulos espaciales. Si algo sigue pareciendo co-localizado, revisar el archivo 0.5 abierto y las propiedades `Position` en Explorer antes de tocar más lógica. Aún falta ejecutar el Place dentro de Roblox Studio.

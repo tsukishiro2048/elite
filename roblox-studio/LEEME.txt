@@ -1,30 +1,31 @@
-ISLAS CAMBIANTES — VERTICAL SLICE 0.4
+ISLAS CAMBIANTES — VERTICAL SLICE 0.5
 
 ABRIR EL JUEGO
 1. Extrae todo el ZIP a una carpeta fácil de encontrar, por ejemplo Documentos\IslasCambiantes.
 2. Abre Roblox Studio.
 3. En Studio, usa File (Archivo) > Open from File (Abrir desde archivo).
-4. Selecciona IslasCambiantes_Prueba_0.4.rbxlx dentro de la carpeta extraída.
+4. Selecciona IslasCambiantes_Prueba_0.5.rbxlx dentro de la carpeta extraída.
 5. Espera a que cargue el Place y pulsa Play para probarlo. Pulsa Stop para terminar.
 
 CÓMO JUGAR
-1. Apareces en el Puerto de Bruma. Acércate al tablón y usa el aviso para iniciar “Reavivar los faros”.
-2. En la expedición, busca las esferas marcadas “LUZ · RECOGER”.
-3. Después de recoger una luz, viaja hasta una estructura distinta marcada “BALIZA · APAGADA” y usa el aviso para entregarla.
-4. Repite hasta encender las tres balizas. Cuando la puerta dorada indique “SALIDA · EXTRAER”, úsala para completar.
-5. Cada participante recibe 5 semillas de sesión. Puedes volver al puerto por tu cuenta; el resto del grupo puede continuar.
+1. Apareces en la isla central de la expedición.
+2. Cruza el puente hacia el oeste hasta “ISLA DE LUCES · OESTE”. Allí están las esferas marcadas “LUZ · RECOGER”.
+3. Después de recoger una luz, cruza de regreso por la isla central y toma el puente del este hacia “SANTUARIO DE BALIZAS · ESTE”.
+4. Entrega la luz en una estructura marcada “BALIZA · APAGADA”. Repite hasta encender las tres.
+5. Cuando el santuario indique “SALIDA · EXTRAER”, usa la puerta. Cada participante recibe 5 semillas de sesión.
 
 QUÉ CAMBIÓ
-- Las ubicaciones de recogida y entrega se separaron visiblemente: el punto más cercano entre una esfera y cualquier baliza está a más de 41 studs.
-- Las esferas y balizas tienen rótulos flotantes distintos; las balizas muestran si están apagadas o encendidas.
-- La puerta señala si está bloqueada o lista para extraer.
-- El generador del mapa incluye una comprobación para impedir que una esfera y una baliza vuelvan a colocarse demasiado cerca.
+- Recogida y entrega están en islas físicamente distintas, conectadas por dos puentes.
+- El centro es una tercera isla de inicio; el puerto sigue siendo otra zona separada.
+- La distancia mínima entre cualquier esfera y cualquier baliza es de más de 194 studs.
+- Rótulos flotantes identifican la isla occidental de luces, el santuario oriental, cada esfera, cada baliza y la salida.
+- El generador comprueba las distancias para evitar que recogida y entrega vuelvan a quedar juntas.
 
 CONTROLES Y NOTAS
 - En teclado se usa E. Roblox muestra el aviso apropiado en pantalla táctil y gamepad.
-- Los mensajes breves del HUD confirman cada interacción o explican qué requisito falta.
+- Puedes completar la misión en solitario o con hasta cuatro personas.
+- Cada participante puede volver al puerto por su cuenta; si quedan otras personas, pueden continuar.
 - Abandonar antes de extraer no da la recompensa de esa misión ni quita semillas de sesión anteriores.
 - Las semillas solo duran mientras está abierto ese servidor de prueba; no hay DataStore.
-- Incluye un puerto graybox, una expedición, MissionService y ObjectiveService.
 - No incluye tienda, Robux, guardado persistente, teletransporte entre Places ni publicación en Roblox.
 - Si Studio muestra un error, abre View > Output y comparte el mensaje rojo completo.
