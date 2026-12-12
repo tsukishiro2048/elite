@@ -1,5 +1,5 @@
 {
-  "name": "Islas Cambiantes - Vertical Slice 0.3",
+  "name": "Islas Cambiantes - Vertical Slice 0.4",
   "tree": {
     "$className": "DataModel",
     "Workspace": {
@@ -220,9 +220,9 @@
                 0
               ],
               "Size": [
-                112,
+                160,
                 4,
-                112
+                160
               ],
               "TopSurface": "Smooth",
               "BottomSurface": "Smooth"
@@ -242,18 +242,18 @@
               "Position": [
                 0,
                 2.14,
-                -1
+                0
               ],
               "Size": [
-                7,
+                8,
                 0.28,
-                92
+                132
               ],
               "TopSurface": "Smooth",
               "BottomSurface": "Smooth"
             }
           },
-          "CaminoOeste": {
+          "CaminoLuzOeste": {
             "$className": "Part",
             "$properties": {
               "Anchored": true,
@@ -265,12 +265,12 @@
                 0.3
               ],
               "Position": [
-                -17,
+                -27,
                 2.14,
-                12
+                40
               ],
               "Size": [
-                34,
+                58,
                 0.28,
                 5
               ],
@@ -278,7 +278,7 @@
               "BottomSurface": "Smooth"
             }
           },
-          "CaminoEste": {
+          "CaminoLuzEste": {
             "$className": "Part",
             "$properties": {
               "Anchored": true,
@@ -290,12 +290,62 @@
                 0.3
               ],
               "Position": [
-                17,
+                27,
                 2.14,
-                -12
+                10
               ],
               "Size": [
-                34,
+                58,
+                0.28,
+                5
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth"
+            }
+          },
+          "CaminoBalizaOeste": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": true,
+              "Material": "WoodPlanks",
+              "Color": [
+                0.52,
+                0.42,
+                0.3
+              ],
+              "Position": [
+                -22,
+                2.14,
+                -20
+              ],
+              "Size": [
+                50,
+                0.28,
+                5
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth"
+            }
+          },
+          "CaminoBalizaEste": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": true,
+              "Material": "WoodPlanks",
+              "Color": [
+                0.52,
+                0.42,
+                0.3
+              ],
+              "Position": [
+                22,
+                2.14,
+                -30
+              ],
+              "Size": [
+                48,
                 0.28,
                 5
               ],
@@ -317,7 +367,7 @@
               "Position": [
                 0,
                 3,
-                40
+                66
               ],
               "Size": [
                 2,
@@ -344,7 +394,7 @@
               "Position": [
                 0,
                 7,
-                47
+                74
               ],
               "Size": [
                 6,
@@ -395,7 +445,7 @@
               "Position": [
                 0,
                 7,
-                -49
+                -73
               ],
               "Size": [
                 6,
@@ -446,7 +496,7 @@
               "Position": [
                 9,
                 7,
-                -49
+                -73
               ],
               "Size": [
                 6,
@@ -495,9 +545,9 @@
                 0.43
               ],
               "Position": [
-                -34,
+                -55,
                 2.4,
-                28
+                40
               ],
               "Size": [
                 6,
@@ -520,9 +570,9 @@
                 0.43
               ],
               "Position": [
-                34,
+                55,
                 2.4,
-                5
+                10
               ],
               "Size": [
                 6,
@@ -547,7 +597,7 @@
               "Position": [
                 0,
                 2.4,
-                -27
+                -55
               ],
               "Size": [
                 6,
@@ -570,9 +620,9 @@
                 0.43
               ],
               "Position": [
-                -24,
+                -45,
                 2.45,
-                12
+                -20
               ],
               "Size": [
                 8,
@@ -595,9 +645,9 @@
                 0.43
               ],
               "Position": [
-                24,
+                45,
                 2.45,
-                -12
+                -30
               ],
               "Size": [
                 8,
@@ -622,7 +672,7 @@
               "Position": [
                 0,
                 2.45,
-                -40
+                5
               ],
               "Size": [
                 8,
@@ -647,9 +697,9 @@
                   0.56
                 ],
                 "Position": [
-                  -34,
+                  -55,
                   4.1,
-                  28
+                  40
                 ],
                 "Size": [
                   2.5,
@@ -700,9 +750,9 @@
                   0.56
                 ],
                 "Position": [
-                  34,
+                  55,
                   4.1,
-                  5
+                  10
                 ],
                 "Size": [
                   2.5,
@@ -755,7 +805,7 @@
                 "Position": [
                   0,
                   4.1,
-                  -27
+                  -55
                 ],
                 "Size": [
                   2.5,
@@ -809,9 +859,9 @@
                   0.54
                 ],
                 "Position": [
-                  -24,
+                  -45,
                   7,
-                  12
+                  -20
                 ],
                 "Size": [
                   4,
@@ -860,9 +910,9 @@
                   0.54
                 ],
                 "Position": [
-                  24,
+                  45,
                   7,
-                  -12
+                  -30
                 ],
                 "Size": [
                   4,
@@ -913,7 +963,7 @@
                 "Position": [
                   0,
                   7,
-                  -40
+                  5
                 ],
                 "Size": [
                   4,
@@ -974,15 +1024,15 @@
     "ServerScriptService": {
       "$className": "ServerScriptService",
       "Main.server.lua": {
-        "$path": "v0.3/Main.server.lua"
+        "$path": "v0.4/Main.server.lua"
       },
       "Services": {
         "$className": "Folder",
         "MissionService": {
-          "$path": "v0.3/Services/MissionService.lua"
+          "$path": "v0.4/Services/MissionService.lua"
         },
         "ObjectiveService": {
-          "$path": "v0.3/Services/ObjectiveService.lua"
+          "$path": "v0.4/Services/ObjectiveService.lua"
         }
       }
     },
@@ -991,7 +1041,7 @@
       "StarterPlayerScripts": {
         "$className": "StarterPlayerScripts",
         "HUD.client.lua": {
-          "$path": "v0.3/HUD.client.lua"
+          "$path": "v0.4/HUD.client.lua"
         }
       }
     }

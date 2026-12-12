@@ -1,25 +1,30 @@
-ISLAS CAMBIANTES — VERTICAL SLICE 0.3
+ISLAS CAMBIANTES — VERTICAL SLICE 0.4
 
 ABRIR EL JUEGO
 1. Extrae todo el ZIP a una carpeta fácil de encontrar, por ejemplo Documentos\IslasCambiantes.
 2. Abre Roblox Studio.
 3. En Studio, usa File (Archivo) > Open from File (Abrir desde archivo).
-4. Selecciona IslasCambiantes_Prueba_0.3.rbxlx dentro de la carpeta extraída.
+4. Selecciona IslasCambiantes_Prueba_0.4.rbxlx dentro de la carpeta extraída.
 5. Espera a que cargue el Place y pulsa Play para probarlo. Pulsa Stop para terminar.
 
 CÓMO JUGAR
-1. Apareces en el Puerto de Bruma. Acércate al tablón de contratos y usa el aviso para iniciar “Reavivar los faros”.
-2. En la expedición, recoge una esfera luminosa y entrégala en una baliza apagada.
-3. Repite hasta encender las tres balizas. La misma persona puede hacer todo; también pueden cooperar hasta cuatro.
-4. Cuando se desbloquee la salida, acércate y usa el aviso para extraer.
-5. La expedición da 5 semillas de sesión a cada participante. Cada persona puede volver al puerto por su cuenta; si quedan otras personas, pueden continuar.
+1. Apareces en el Puerto de Bruma. Acércate al tablón y usa el aviso para iniciar “Reavivar los faros”.
+2. En la expedición, busca las esferas marcadas “LUZ · RECOGER”.
+3. Después de recoger una luz, viaja hasta una estructura distinta marcada “BALIZA · APAGADA” y usa el aviso para entregarla.
+4. Repite hasta encender las tres balizas. Cuando la puerta dorada indique “SALIDA · EXTRAER”, úsala para completar.
+5. Cada participante recibe 5 semillas de sesión. Puedes volver al puerto por tu cuenta; el resto del grupo puede continuar.
+
+QUÉ CAMBIÓ
+- Las ubicaciones de recogida y entrega se separaron visiblemente: el punto más cercano entre una esfera y cualquier baliza está a más de 41 studs.
+- Las esferas y balizas tienen rótulos flotantes distintos; las balizas muestran si están apagadas o encendidas.
+- La puerta señala si está bloqueada o lista para extraer.
+- El generador del mapa incluye una comprobación para impedir que una esfera y una baliza vuelvan a colocarse demasiado cerca.
 
 CONTROLES Y NOTAS
-- En teclado se usa E. Roblox muestra su aviso de interacción en pantalla táctil y gamepad.
-- Ahora aparecen avisos breves al recoger luz, encender balizas, desbloquear la salida y reclamar recompensa.
-- Si no llevas una luz al interactuar con una baliza, el HUD explica qué hacer.
-- Abandonar antes de extraer no da la recompensa de esa misión, pero tampoco quita semillas de sesión anteriores.
+- En teclado se usa E. Roblox muestra el aviso apropiado en pantalla táctil y gamepad.
+- Los mensajes breves del HUD confirman cada interacción o explican qué requisito falta.
+- Abandonar antes de extraer no da la recompensa de esa misión ni quita semillas de sesión anteriores.
 - Las semillas solo duran mientras está abierto ese servidor de prueba; no hay DataStore.
-- El proyecto contiene un puerto graybox, una expedición, MissionService y ObjectiveService.
+- Incluye un puerto graybox, una expedición, MissionService y ObjectiveService.
 - No incluye tienda, Robux, guardado persistente, teletransporte entre Places ni publicación en Roblox.
 - Si Studio muestra un error, abre View > Output y comparte el mensaje rojo completo.

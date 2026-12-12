@@ -1,4 +1,4 @@
-"""Generate the Rojo/Roda project tree for Islas Cambiantes v0.3."""
+"""Generate the Rojo/Roda project tree for Islas Cambiantes v0.4."""
 
 import json
 from pathlib import Path
@@ -115,33 +115,47 @@ def build_world():
 
     expedition_children = {
         "IslaExpedicion": part(
-            "IslaExpedicion", [112, 4, 112], [0, 0, 0], [0.34, 0.5, 0.42], "Grass"
+            "IslaExpedicion", [160, 4, 160], [0, 0, 0], [0.34, 0.5, 0.42], "Grass"
         ),
         "CaminoPrincipal": part(
             "CaminoPrincipal",
-            [7, 0.28, 92],
-            [0, 2.14, -1],
+            [8, 0.28, 132],
+            [0, 2.14, 0],
             [0.52, 0.42, 0.3],
             "WoodPlanks",
         ),
-        "CaminoOeste": part(
-            "CaminoOeste",
-            [34, 0.28, 5],
-            [-17, 2.14, 12],
+        "CaminoLuzOeste": part(
+            "CaminoLuzOeste",
+            [58, 0.28, 5],
+            [-27, 2.14, 40],
             [0.52, 0.42, 0.3],
             "WoodPlanks",
         ),
-        "CaminoEste": part(
-            "CaminoEste",
-            [34, 0.28, 5],
-            [17, 2.14, -12],
+        "CaminoLuzEste": part(
+            "CaminoLuzEste",
+            [58, 0.28, 5],
+            [27, 2.14, 10],
+            [0.52, 0.42, 0.3],
+            "WoodPlanks",
+        ),
+        "CaminoBalizaOeste": part(
+            "CaminoBalizaOeste",
+            [50, 0.28, 5],
+            [-22, 2.14, -20],
+            [0.52, 0.42, 0.3],
+            "WoodPlanks",
+        ),
+        "CaminoBalizaEste": part(
+            "CaminoBalizaEste",
+            [48, 0.28, 5],
+            [22, 2.14, -30],
             [0.52, 0.42, 0.3],
             "WoodPlanks",
         ),
         "PuntoDeAparicion": part(
             "PuntoDeAparicion",
             [2, 1, 2],
-            [0, 3, 40],
+            [0, 3, 66],
             [0.36, 0.79, 0.76],
             "Neon",
             extra={"Transparency": 1, "CanCollide": False, "CanQuery": False},
@@ -149,7 +163,7 @@ def build_world():
         "PortalRetorno": part(
             "PortalRetorno",
             [6, 10, 3],
-            [0, 7, 47],
+            [0, 7, 74],
             [0.25, 0.76, 0.78],
             "Neon",
             extra={"CanCollide": False},
@@ -161,7 +175,7 @@ def build_world():
         "Salida": part(
             "Salida",
             [6, 10, 3],
-            [0, 7, -49],
+            [0, 7, -73],
             [1.0, 0.78, 0.4],
             "Neon",
             extra={"CanCollide": False},
@@ -173,7 +187,7 @@ def build_world():
         "PortalRetornoSalida": part(
             "PortalRetornoSalida",
             [6, 10, 3],
-            [9, 7, -49],
+            [9, 7, -73],
             [0.25, 0.76, 0.78],
             "Neon",
             extra={"CanCollide": False},
@@ -184,9 +198,19 @@ def build_world():
         ),
     }
 
-    fragment_positions = [(-34, 4.1, 28), (34, 4.1, 5), (0, 4.1, -27)]
+    # Keep every pickup clearly away from every delivery beacon. This is an
+    # explicit regression guard for the reported "pick up and deliver here" feel.
+    fragment_positions = [(-55, 4.1, 40), (55, 4.1, 10), (0, 4.1, -55)]
+    beacon_positions = [(-45, 7, -20), (45, 7, -30), (0, 7, 5)]
+    minimum_distance = min(
+        ((fx - bx) ** 2 + (fz - bz) ** 2) ** 0.5
+        for fx, _, fz in fragment_positions
+        for bx, _, bz in beacon_positions
+    )
+    assert minimum_distance >= 35, f"pickup/beacon locations too close: {minimum_distance:.1f} studs"
+    print(f"Minimum pickup-to-beacon distance: {minimum_distance:.1f} studs")
+
     fragment_folder_children = {}
-    beacon_positions = [(-24, 7, 12), (24, 7, -12), (0, 7, -40)]
     beacon_folder_children = {}
 
     for index, (x, y, z) in enumerate(fragment_positions, start=1):
@@ -243,7 +267,7 @@ def build_world():
 
 
 project = {
-    "name": "Islas Cambiantes - Vertical Slice 0.3",
+    "name": "Islas Cambiantes - Vertical Slice 0.4",
     "tree": {
         "$className": "DataModel",
         "Workspace": {
@@ -262,18 +286,18 @@ project = {
         },
         "ServerScriptService": {
             "$className": "ServerScriptService",
-            "Main.server.lua": {"$path": "v0.3/Main.server.lua"},
+            "Main.server.lua": {"$path": "v0.4/Main.server.lua"},
             "Services": {
                 "$className": "Folder",
-                "MissionService": {"$path": "v0.3/Services/MissionService.lua"},
-                "ObjectiveService": {"$path": "v0.3/Services/ObjectiveService.lua"},
+                "MissionService": {"$path": "v0.4/Services/MissionService.lua"},
+                "ObjectiveService": {"$path": "v0.4/Services/ObjectiveService.lua"},
             },
         },
         "StarterPlayer": {
             "$className": "StarterPlayer",
             "StarterPlayerScripts": {
                 "$className": "StarterPlayerScripts",
-                "HUD.client.lua": {"$path": "v0.3/HUD.client.lua"},
+                "HUD.client.lua": {"$path": "v0.4/HUD.client.lua"},
             },
         },
     },

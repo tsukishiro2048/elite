@@ -1,6 +1,6 @@
 # Islas Cambiantes — Diseño, arquitectura e ingeniería para Roblox
 
-**Estado:** vertical slice local 0.3; incluye un puerto graybox, una expedición jugable, servicios separados y confirmaciones de interacción. Falta probarlo en Roblox Studio.
+**Estado:** vertical slice local 0.4; incluye un puerto graybox, una expedición jugable, servicios separados, confirmaciones y señales espaciales. Falta probarlo en Roblox Studio.
 
 **Plataforma:** Roblox Experience, móvil primero; PC y gamepad compatibles.
 
@@ -10,7 +10,7 @@
 
 **Primera vez en Studio:** sigue la [guía para principiantes](PRIMEROS_PASOS_ROBLOX_STUDIO.md). El flujo acordado es entregar cada iteración en un ZIP que se abre localmente en Roblox Studio.
 
-> La versión 0.3 es un Place local de prueba; no se ha ejecutado aún dentro de Roblox Studio, no incluye persistencia o compras y no está publicada como experiencia de Roblox. La arquitectura posterior descrita aquí sigue siendo propuesta.
+> La versión 0.4 es un Place local de prueba; no se ha ejecutado aún dentro de Roblox Studio, no incluye persistencia o compras y no está publicada como experiencia de Roblox. La arquitectura posterior descrita aquí sigue siendo propuesta.
 
 ---
 
@@ -477,6 +477,6 @@ Primera ronda cualitativa con grupos pequeños: ¿entienden el objetivo?, ¿se c
 - Sin editor abierto ni chat libre creado por jugadores en el lanzamiento.
 - Prototipo primero en un Place; separar Puerto y Expedición en Places distintos cuando el bucle y el grupo estén probados.
 
-**Implementado en la vertical slice 0.3:** graybox del Puerto de Bruma y una expedición en un Place; `MissionService` gestiona inicio, estado, grupo, retorno individual y recompensa de sesión; `ObjectiveService` valida recolección y entrega de luces en servidor. El HUD añade confirmaciones breves y explicaciones cuando falta un requisito. No se añadió persistencia ni tienda.
+**Implementado en la vertical slice 0.4:** el graybox del Puerto de Bruma y la expedición; `MissionService` gestiona inicio, estado, grupo, retorno individual y recompensa de sesión; `ObjectiveService` valida recolección y entrega de luces. Las ubicaciones de recogida y entrega están separadas por más de 41 studs, hay rótulos espaciales distintos y el generador comprueba que no vuelvan a solaparse. No se añadió persistencia ni tienda.
 
-**Siguiente paso:** abrir el ZIP en Roblox Studio y validar el bucle con 1 y 2–4 clientes. Como aún no se ha observado una sesión real en Studio, investigar cualquier fallo o sensación rara reportada por el usuario antes de añadir otra misión o DataStore.
+**Siguiente paso:** abrir el ZIP en Roblox Studio y validar el flujo con 1 y 2–4 clientes, especialmente la distancia entre cada luz y las balizas y la actualización de los rótulos. Aún falta observar una sesión real en Studio.
