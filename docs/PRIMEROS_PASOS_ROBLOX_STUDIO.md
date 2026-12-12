@@ -2,27 +2,28 @@
 
 No necesitas saber programar. El ZIP contiene un Place listo para abrir; no tienes que copiar ni pegar código.
 
-## Versión 0.8
+## Versión 0.9
 
-La expedición tiene tres islas conectadas por puentes: el **centro** es el punto de aparición, las **luces** están al oeste y las **balizas** al este. Sigue la ruta del HUD: sin luz, ve al oeste; con luz, vuelve al centro y cruza hacia el este. Enciende tres balizas para abrir la salida dorada.
+La expedición tiene tres islas: **centro** (inicio), **oeste** (recoger esferas) y **este** (entregar en balizas). Sigue el rumbo del HUD: sin luz, ve al oeste; con luz, cruza al este. Enciende tres balizas para abrir la salida dorada.
 
-Se eliminaron las `PointLight` del mapa y el HUD revisa la isla cada medio segundo, no en cada frame. Esto busca aliviar el rendimiento, pero todavía no se ha medido en Roblox Studio. Los rótulos 3D se limitan a los objetivos cercanos.
+Los prompts ahora se habilitan desde el servidor, no cambiando su distancia local en cada cliente. En una partida en solitario, la baliza no debe mostrar una acción de entrega cuando no llevas luz; el servidor también valida el estado al pulsar **E**. El contador **1 / 3** significa una baliza encendida y dos pendientes.
+
+La escena del Place contiene 75 instancias y ninguna `PointLight`; el HUD actualiza el rumbo dos veces por segundo. Aun así, no se ha medido el rendimiento real en Studio.
 
 ## Abrirlo en Windows
 
-1. Descarga el ZIP y elige **Extraer todo** en el Explorador. No abras el Place desde dentro del ZIP.
-2. Abre Roblox Studio.
-3. Elige **Archivo → Abrir desde archivo…** (en inglés, **File → Open from File…**).
-4. Abre `IslasCambiantes_Prueba_0.8.rbxlx` desde la carpeta extraída. Comprueba el **0.8** del nombre.
-5. Pulsa **Play** y sigue el texto del HUD, los letreros cercanos y los puentes. Para interactuar, usa **E**.
-6. Al terminar, pulsa **Stop**.
+1. Descarga el ZIP y elige **Extraer todo**. No abras el Place desde dentro del ZIP.
+2. Abre Roblox Studio y elige **Archivo → Abrir desde archivo…** (en inglés, **File → Open from File…**).
+3. Abre `IslasCambiantes_Prueba_0.9.rbxlx` desde la carpeta extraída. Comprueba el **0.9** del nombre.
+4. Pulsa **Play**. Sigue el HUD, los letreros cercanos y los puentes. Interactúa con **E**.
+5. Al terminar, pulsa **Stop**.
 
-No publiques la experiencia ni cambies la configuración de Roblox para esta prueba.
+No publiques la experiencia.
 
 ## Si algo falla
 
-- **El rendimiento sigue bajo:** detén la prueba; anota si ocurre al cargar o al caminar y, si puedes, el FPS que muestra Studio.
-- **El bug sigue:** envíame una captura de la versión 0.8 donde se vea el HUD y el lugar exacto. No hace falta copiar código.
-- **Studio muestra un error:** abre **Vista → Salida** (**View → Output**) y comparte el primer mensaje rojo completo.
+- **No puedes recoger o entregar:** comprueba si aparece el prompt E cerca del objeto. Si aparece pero al pulsarlo no cambia el HUD/contador, abre **Vista → Salida** (**View → Output**) y envíame el primer error rojo; si no aparece, envíame una captura del lugar y del HUD.
+- **Studio va lento antes de Play:** en ese momento los scripts del juego no están ejecutándose. Dime si ocurre al abrir el archivo o al acercar la cámara a alguna zona.
+- **Studio va lento solo durante Play:** indícalo; todavía falta medir FPS allí.
 
-Aún no he ejecutado ni medido esta versión dentro de Roblox Studio. El diseño general está en [Islas Cambiantes — Diseño, arquitectura e ingeniería](ISLAS_CAMBIANTES_ROBLOX.md).
+No he ejecutado esta versión dentro de Roblox Studio. El diseño general está en [Islas Cambiantes — Diseño, arquitectura e ingeniería](ISLAS_CAMBIANTES_ROBLOX.md).

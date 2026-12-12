@@ -1,6 +1,6 @@
 # Islas Cambiantes — Diseño, arquitectura e ingeniería para Roblox
 
-**Estado:** vertical slice local 0.8; mantiene la expedición en tres islas, rótulos cercanos y menos luces dinámicas y trabajo de actualización del HUD. Falta probarlo y medirlo en Roblox Studio.
+**Estado:** vertical slice local 0.9; mantiene la expedición en tres islas, sin luces dinámicas y con prompts controlados en servidor. Falta probarlo y medirlo en Roblox Studio.
 
 **Plataforma:** Roblox Experience, móvil primero; PC y gamepad compatibles.
 
@@ -10,7 +10,7 @@
 
 **Primera vez en Studio:** sigue la [guía para principiantes](PRIMEROS_PASOS_ROBLOX_STUDIO.md). El flujo acordado es entregar cada iteración en un ZIP que se abre localmente en Roblox Studio.
 
-> La versión 0.8 es un Place local de prueba; no se ha ejecutado aún dentro de Roblox Studio, no incluye persistencia o compras y no está publicada como experiencia de Roblox. La arquitectura posterior descrita aquí sigue siendo propuesta.
+> La versión 0.9 es un Place local de prueba; no se ha ejecutado aún dentro de Roblox Studio, no incluye persistencia o compras y no está publicada como experiencia de Roblox. La arquitectura posterior descrita aquí sigue siendo propuesta.
 
 ---
 
@@ -477,6 +477,6 @@ Primera ronda cualitativa con grupos pequeños: ¿entienden el objetivo?, ¿se c
 - Sin editor abierto ni chat libre creado por jugadores en el lanzamiento.
 - Prototipo primero en un Place; separar Puerto y Expedición en Places distintos cuando el bucle y el grupo estén probados.
 
-**Implementado en la vertical slice 0.8:** se conservan las tres islas separadas y la guía de rumbo de 0.7. Se eliminaron todas las instancias `PointLight`; faro, fragmentos y balizas se distinguen por material y color. El HUD consulta la zona cada 0,5 s, no en cada frame. Los rótulos siguen cerca de los objetivos y la salida solo aparece cuando se desbloquea. La distancia mínima entre esferas y balizas es 194,2 studs; el generador exige más de 194.
+**Implementado en la vertical slice 0.9:** se conservan las tres islas separadas, el bajo número de instancias y la guía de rumbo de 0.8. No hay `PointLight`; el HUD consulta la zona cada 0,5 s. El HUD ya no modifica propiedades locales de los `ProximityPrompt`: el servidor habilita recogida/entrega según si participantes tienen luz y valida cada activación. En solitario, la baliza no ofrece entrega con las manos vacías. La distancia mínima entre esferas y balizas sigue en 194,2 studs.
 
-**Verificación pendiente:** sintaxis Luau, XML, estructura del mapa, número de luces y ZIP se pueden validar estáticamente. El rendimiento y el bug visual necesitan comprobación real en Roblox Studio; todavía no se ha hecho un perfil de fotogramas allí.
+**Verificación pendiente:** sintaxis Luau, Place XML, configuración de prompts, ZIP y reconstrucción se validan estáticamente. No se ha ejecutado ni perfilado en Roblox Studio. Si el editor va lento antes de pulsar Play, los scripts de juego aún no se están ejecutando; hay que distinguirlo de una caída durante la partida.
