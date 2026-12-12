@@ -1,4 +1,4 @@
-"""Generate the Rojo/Roda project tree for Islas Cambiantes v0.6."""
+"""Generate the Rojo/Roda project tree for Islas Cambiantes v0.7."""
 
 import json
 from pathlib import Path
@@ -187,7 +187,12 @@ def build_world():
         ),
         "PuntoDeAparicion": part(
             "PuntoDeAparicion", [2, 1, 2], [0, 3, 0], [0.36, 0.79, 0.76], "Neon",
-            extra={"Transparency": 1, "CanCollide": False, "CanQuery": False},
+            extra={
+                "Transparency": 1,
+                "CanCollide": False,
+                "CanQuery": False,
+                "Orientation": [0, 90, 0],
+            },
         ),
         "PortalRetorno": part(
             "PortalRetorno", [6, 10, 3], [0, 7, 34], [0.25, 0.76, 0.78], "Neon",
@@ -215,7 +220,7 @@ def build_world():
         ),
     }
 
-    # Large, non-blocking wayfinding signs make the route readable from each island.
+    # Nearby, non-blocking wayfinding signs support the HUD without crowding the view.
     add_signpost(expedition_children, "SenalLucesCentro", -36, 8, [0.2, 0.78, 0.76])
     add_signpost(expedition_children, "SenalSantuarioCentro", 36, 8, [1.0, 0.66, 0.28])
     add_signpost(expedition_children, "SenalCentroLuces", -85, 8, [0.2, 0.78, 0.76])
@@ -290,7 +295,7 @@ def build_world():
 
 
 project = {
-    "name": "Islas Cambiantes - Vertical Slice 0.6",
+    "name": "Islas Cambiantes - Vertical Slice 0.7",
     "tree": {
         "$className": "DataModel",
         "Workspace": {
@@ -309,18 +314,18 @@ project = {
         },
         "ServerScriptService": {
             "$className": "ServerScriptService",
-            "Main.server.lua": {"$path": "v0.6/Main.server.lua"},
+            "Main.server.lua": {"$path": "v0.7/Main.server.lua"},
             "Services": {
                 "$className": "Folder",
-                "MissionService": {"$path": "v0.6/Services/MissionService.lua"},
-                "ObjectiveService": {"$path": "v0.6/Services/ObjectiveService.lua"},
+                "MissionService": {"$path": "v0.7/Services/MissionService.lua"},
+                "ObjectiveService": {"$path": "v0.7/Services/ObjectiveService.lua"},
             },
         },
         "StarterPlayer": {
             "$className": "StarterPlayer",
             "StarterPlayerScripts": {
                 "$className": "StarterPlayerScripts",
-                "HUD.client.lua": {"$path": "v0.6/HUD.client.lua"},
+                "HUD.client.lua": {"$path": "v0.7/HUD.client.lua"},
             },
         },
     },

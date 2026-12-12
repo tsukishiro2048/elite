@@ -1,5 +1,5 @@
 {
-  "name": "Islas Cambiantes - Vertical Slice 0.6",
+  "name": "Islas Cambiantes - Vertical Slice 0.7",
   "tree": {
     "$className": "DataModel",
     "Workspace": {
@@ -627,7 +627,12 @@
               "TopSurface": "Smooth",
               "BottomSurface": "Smooth",
               "Transparency": 1,
-              "CanQuery": false
+              "CanQuery": false,
+              "Orientation": [
+                0,
+                90,
+                0
+              ]
             }
           },
           "PortalRetorno": {
@@ -1638,15 +1643,15 @@
     "ServerScriptService": {
       "$className": "ServerScriptService",
       "Main.server.lua": {
-        "$path": "v0.6/Main.server.lua"
+        "$path": "v0.7/Main.server.lua"
       },
       "Services": {
         "$className": "Folder",
         "MissionService": {
-          "$path": "v0.6/Services/MissionService.lua"
+          "$path": "v0.7/Services/MissionService.lua"
         },
         "ObjectiveService": {
-          "$path": "v0.6/Services/ObjectiveService.lua"
+          "$path": "v0.7/Services/ObjectiveService.lua"
         }
       }
     },
@@ -1655,7 +1660,7 @@
       "StarterPlayerScripts": {
         "$className": "StarterPlayerScripts",
         "HUD.client.lua": {
-          "$path": "v0.6/HUD.client.lua"
+          "$path": "v0.7/HUD.client.lua"
         }
       }
     }

@@ -1,6 +1,6 @@
 # Islas Cambiantes — Diseño, arquitectura e ingeniería para Roblox
 
-**Estado:** vertical slice local 0.6; incluye un puerto graybox, una expedición en tres islas, indicaciones de ruta y prompts de objetivos filtrados por jugador. Falta probarlo en Roblox Studio.
+**Estado:** vertical slice local 0.7; incluye un puerto graybox, una expedición en tres islas, rumbo inicial hacia el oeste y rótulos cercanos para reducir el solapamiento visual. Falta probarlo en Roblox Studio.
 
 **Plataforma:** Roblox Experience, móvil primero; PC y gamepad compatibles.
 
@@ -10,7 +10,7 @@
 
 **Primera vez en Studio:** sigue la [guía para principiantes](PRIMEROS_PASOS_ROBLOX_STUDIO.md). El flujo acordado es entregar cada iteración en un ZIP que se abre localmente en Roblox Studio.
 
-> La versión 0.6 es un Place local de prueba; no se ha ejecutado aún dentro de Roblox Studio, no incluye persistencia o compras y no está publicada como experiencia de Roblox. La arquitectura posterior descrita aquí sigue siendo propuesta.
+> La versión 0.7 es un Place local de prueba; no se ha ejecutado aún dentro de Roblox Studio, no incluye persistencia o compras y no está publicada como experiencia de Roblox. La arquitectura posterior descrita aquí sigue siendo propuesta.
 
 ---
 
@@ -477,6 +477,6 @@ Primera ronda cualitativa con grupos pequeños: ¿entienden el objetivo?, ¿se c
 - Sin editor abierto ni chat libre creado por jugadores en el lanzamiento.
 - Prototipo primero en un Place; separar Puerto y Expedición en Places distintos cuando el bucle y el grupo estén probados.
 
-**Implementado en la vertical slice 0.6:** se conservan las tres islas —luces al oeste y santuario al este— conectadas por puentes. El cliente oculta los prompts de recogida mientras la persona lleva una luz y los de entrega cuando no la lleva; el servidor sigue validando cada acción. Se añadieron letreros en los puentes, una guía de rumbo que cambia según la isla, balizas más visibles y menor alcance para los rótulos del portal de retorno. Los objetivos están separados por más de 194 studs; el generador exige una distancia estrictamente superior a 194. No se añadió persistencia ni tienda.
+**Implementado en la vertical slice 0.7:** se conservan las tres islas —luces al oeste y santuario al este— conectadas por puentes. El cliente oculta los prompts incompatibles con el estado de carga, con validación autoritativa en servidor. El punto de aparición mira al oeste. Se retiraron los rótulos lejanos de nombre de isla, se acortó el alcance y tamaño de rótulos 3D, se desactivó `AlwaysOnTop` y la etiqueta de salida solo aparece cuando se desbloquea. Los objetivos están separados por más de 194 studs; el generador exige una distancia estrictamente superior a 194.
 
-**Verificación pendiente:** Place XML, scripts Luau y estructura/posición de objetivos se pueden validar estáticamente; el flujo aún requiere ejecución dentro de Roblox Studio. Probar en particular que sin luz no aparezca el prompt `Entregar luz`, que recoger una esfera habilite ese prompt solo para quien la lleva, y que el rótulo del portal no se superponga con las balizas.
+**Verificación pendiente:** Place XML, scripts Luau y estructura/posición se pueden validar estáticamente; el aspecto y flujo todavía requieren ejecución dentro de Roblox Studio. Comprobar especialmente que los letreros no se monten unos sobre otros desde el spawn y que el puente oeste se vea desde el punto de aparición.
