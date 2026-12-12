@@ -1,4 +1,4 @@
-"""Generate the Rojo/Roda project tree for Islas Cambiantes v0.7."""
+"""Generate the Rojo/Roda project tree for Islas Cambiantes v0.8."""
 
 import json
 from pathlib import Path
@@ -47,18 +47,6 @@ def prompt(action, object_text, enabled=False, hold=0.2, distance=12):
     )
 
 
-def point_light(color, brightness=0.5, reach=16):
-    return node(
-        "PointLight",
-        {
-            "Color": color,
-            "Brightness": brightness,
-            "Range": reach,
-            "Shadows": False,
-        },
-    )
-
-
 def add_signpost(children, name, x, z, color):
     """Add a low, non-blocking signboard and its two supports."""
     children[name] = part(
@@ -68,7 +56,6 @@ def add_signpost(children, name, x, z, color):
         color,
         "WoodPlanks",
         extra={"CanCollide": False, "CanTouch": False},
-        children={"PointLight": point_light(color, 0.6, 12)},
     )
     for suffix, offset in (("PosteA", -3), ("PosteB", 3)):
         post_name = f"{name}_{suffix}"
@@ -113,7 +100,6 @@ def build_world():
             [0.57, 0.43, 0.28],
             "WoodPlanks",
             children={
-                "PointLight": point_light([0.55, 0.88, 0.9], 0.45, 14),
                 "ProximityPrompt": prompt("Iniciar", "Reavivar los faros", True, 0.35, 12),
             },
         ),
@@ -122,10 +108,7 @@ def build_world():
             [3, 10, 3],
             [-347, 7, 0],
             [0.36, 0.57, 0.61],
-            "Metal",
-            children={
-                "PointLight": point_light([0.39, 0.85, 0.92], 1.0, 24),
-            },
+            "Neon",
         ),
         "BancoPuerto": part(
             "BancoPuerto",
@@ -198,7 +181,6 @@ def build_world():
             "PortalRetorno", [6, 10, 3], [0, 7, 34], [0.25, 0.76, 0.78], "Neon",
             extra={"CanCollide": False},
             children={
-                "PointLight": point_light([0.3, 0.9, 0.95], 0.8, 18),
                 "ProximityPrompt": prompt("Volver", "Puerto de Bruma", False, 1.0, 12),
             },
         ),
@@ -206,7 +188,6 @@ def build_world():
             "Salida", [6, 10, 3], [116, 7, -27], [1.0, 0.78, 0.4], "Neon",
             extra={"CanCollide": False},
             children={
-                "PointLight": point_light([1.0, 0.72, 0.28], 0.35, 20),
                 "ProximityPrompt": prompt("Extraer", "Salida de la expedición", False, 0.35, 12),
             },
         ),
@@ -214,7 +195,6 @@ def build_world():
             "PortalRetornoSalida", [6, 10, 3], [124, 7, -27], [0.25, 0.76, 0.78], "Neon",
             extra={"CanCollide": False},
             children={
-                "PointLight": point_light([0.3, 0.9, 0.95], 0.6, 16),
                 "ProximityPrompt": prompt("Volver", "Puerto de Bruma", False, 0.5, 12),
             },
         ),
@@ -257,7 +237,6 @@ def build_world():
             "Neon",
             extra={"Shape": "Ball", "CanCollide": False, "CanTouch": False},
             children={
-                "PointLight": point_light([1.0, 0.88, 0.56], 2.0, 22),
                 "ProximityPrompt": prompt("Recoger", "Fragmento de luz", False, 0.25, 10),
             },
         )
@@ -277,7 +256,6 @@ def build_world():
             [0.12, 0.52, 0.68],
             "Metal",
             children={
-                "PointLight": point_light([0.2, 0.85, 1.0], 1.1, 24),
                 "ProximityPrompt": prompt("Entregar luz", f"Baliza {index}", False, 0.3, 10),
             },
         )
@@ -295,7 +273,7 @@ def build_world():
 
 
 project = {
-    "name": "Islas Cambiantes - Vertical Slice 0.7",
+    "name": "Islas Cambiantes - Vertical Slice 0.8",
     "tree": {
         "$className": "DataModel",
         "Workspace": {
@@ -314,18 +292,18 @@ project = {
         },
         "ServerScriptService": {
             "$className": "ServerScriptService",
-            "Main.server.lua": {"$path": "v0.7/Main.server.lua"},
+            "Main.server.lua": {"$path": "v0.8/Main.server.lua"},
             "Services": {
                 "$className": "Folder",
-                "MissionService": {"$path": "v0.7/Services/MissionService.lua"},
-                "ObjectiveService": {"$path": "v0.7/Services/ObjectiveService.lua"},
+                "MissionService": {"$path": "v0.8/Services/MissionService.lua"},
+                "ObjectiveService": {"$path": "v0.8/Services/ObjectiveService.lua"},
             },
         },
         "StarterPlayer": {
             "$className": "StarterPlayer",
             "StarterPlayerScripts": {
                 "$className": "StarterPlayerScripts",
-                "HUD.client.lua": {"$path": "v0.7/HUD.client.lua"},
+                "HUD.client.lua": {"$path": "v0.8/HUD.client.lua"},
             },
         },
     },

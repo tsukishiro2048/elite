@@ -1,5 +1,5 @@
 {
-  "name": "Islas Cambiantes - Vertical Slice 0.7",
+  "name": "Islas Cambiantes - Vertical Slice 0.8",
   "tree": {
     "$className": "DataModel",
     "Workspace": {
@@ -110,19 +110,6 @@
               "TopSurface": "Smooth",
               "BottomSurface": "Smooth"
             },
-            "PointLight": {
-              "$className": "PointLight",
-              "$properties": {
-                "Color": [
-                  0.55,
-                  0.88,
-                  0.9
-                ],
-                "Brightness": 0.45,
-                "Range": 14,
-                "Shadows": false
-              }
-            },
             "ProximityPrompt": {
               "$className": "ProximityPrompt",
               "$properties": {
@@ -142,7 +129,7 @@
             "$properties": {
               "Anchored": true,
               "CanCollide": true,
-              "Material": "Metal",
+              "Material": "Neon",
               "Color": [
                 0.36,
                 0.57,
@@ -160,19 +147,6 @@
               ],
               "TopSurface": "Smooth",
               "BottomSurface": "Smooth"
-            },
-            "PointLight": {
-              "$className": "PointLight",
-              "$properties": {
-                "Color": [
-                  0.39,
-                  0.85,
-                  0.92
-                ],
-                "Brightness": 1.0,
-                "Range": 24,
-                "Shadows": false
-              }
             }
           },
           "BancoPuerto": {
@@ -659,19 +633,6 @@
               "TopSurface": "Smooth",
               "BottomSurface": "Smooth"
             },
-            "PointLight": {
-              "$className": "PointLight",
-              "$properties": {
-                "Color": [
-                  0.3,
-                  0.9,
-                  0.95
-                ],
-                "Brightness": 0.8,
-                "Range": 18,
-                "Shadows": false
-              }
-            },
             "ProximityPrompt": {
               "$className": "ProximityPrompt",
               "$properties": {
@@ -709,19 +670,6 @@
               ],
               "TopSurface": "Smooth",
               "BottomSurface": "Smooth"
-            },
-            "PointLight": {
-              "$className": "PointLight",
-              "$properties": {
-                "Color": [
-                  1.0,
-                  0.72,
-                  0.28
-                ],
-                "Brightness": 0.35,
-                "Range": 20,
-                "Shadows": false
-              }
             },
             "ProximityPrompt": {
               "$className": "ProximityPrompt",
@@ -761,19 +709,6 @@
               "TopSurface": "Smooth",
               "BottomSurface": "Smooth"
             },
-            "PointLight": {
-              "$className": "PointLight",
-              "$properties": {
-                "Color": [
-                  0.3,
-                  0.9,
-                  0.95
-                ],
-                "Brightness": 0.6,
-                "Range": 16,
-                "Shadows": false
-              }
-            },
             "ProximityPrompt": {
               "$className": "ProximityPrompt",
               "$properties": {
@@ -812,19 +747,6 @@
               "TopSurface": "Smooth",
               "BottomSurface": "Smooth",
               "CanTouch": false
-            },
-            "PointLight": {
-              "$className": "PointLight",
-              "$properties": {
-                "Color": [
-                  0.2,
-                  0.78,
-                  0.76
-                ],
-                "Brightness": 0.6,
-                "Range": 12,
-                "Shadows": false
-              }
             }
           },
           "SenalLucesCentro_PosteA": {
@@ -903,19 +825,6 @@
               "TopSurface": "Smooth",
               "BottomSurface": "Smooth",
               "CanTouch": false
-            },
-            "PointLight": {
-              "$className": "PointLight",
-              "$properties": {
-                "Color": [
-                  1.0,
-                  0.66,
-                  0.28
-                ],
-                "Brightness": 0.6,
-                "Range": 12,
-                "Shadows": false
-              }
             }
           },
           "SenalSantuarioCentro_PosteA": {
@@ -994,19 +903,6 @@
               "TopSurface": "Smooth",
               "BottomSurface": "Smooth",
               "CanTouch": false
-            },
-            "PointLight": {
-              "$className": "PointLight",
-              "$properties": {
-                "Color": [
-                  0.2,
-                  0.78,
-                  0.76
-                ],
-                "Brightness": 0.6,
-                "Range": 12,
-                "Shadows": false
-              }
             }
           },
           "SenalCentroLuces_PosteA": {
@@ -1085,19 +981,6 @@
               "TopSurface": "Smooth",
               "BottomSurface": "Smooth",
               "CanTouch": false
-            },
-            "PointLight": {
-              "$className": "PointLight",
-              "$properties": {
-                "Color": [
-                  1.0,
-                  0.66,
-                  0.28
-                ],
-                "Brightness": 0.6,
-                "Range": 12,
-                "Shadows": false
-              }
             }
           },
           "SenalCentroSantuario_PosteA": {
@@ -1330,19 +1213,6 @@
                 "Shape": "Ball",
                 "CanTouch": false
               },
-              "PointLight": {
-                "$className": "PointLight",
-                "$properties": {
-                  "Color": [
-                    1.0,
-                    0.88,
-                    0.56
-                  ],
-                  "Brightness": 2.0,
-                  "Range": 22,
-                  "Shadows": false
-                }
-              },
               "ProximityPrompt": {
                 "$className": "ProximityPrompt",
                 "$properties": {
@@ -1383,19 +1253,6 @@
                 "Shape": "Ball",
                 "CanTouch": false
               },
-              "PointLight": {
-                "$className": "PointLight",
-                "$properties": {
-                  "Color": [
-                    1.0,
-                    0.88,
-                    0.56
-                  ],
-                  "Brightness": 2.0,
-                  "Range": 22,
-                  "Shadows": false
-                }
-              },
               "ProximityPrompt": {
                 "$className": "ProximityPrompt",
                 "$properties": {
@@ -1435,19 +1292,6 @@
                 "BottomSurface": "Smooth",
                 "Shape": "Ball",
                 "CanTouch": false
-              },
-              "PointLight": {
-                "$className": "PointLight",
-                "$properties": {
-                  "Color": [
-                    1.0,
-                    0.88,
-                    0.56
-                  ],
-                  "Brightness": 2.0,
-                  "Range": 22,
-                  "Shadows": false
-                }
               },
               "ProximityPrompt": {
                 "$className": "ProximityPrompt",
@@ -1490,19 +1334,6 @@
                 "TopSurface": "Smooth",
                 "BottomSurface": "Smooth"
               },
-              "PointLight": {
-                "$className": "PointLight",
-                "$properties": {
-                  "Color": [
-                    0.2,
-                    0.85,
-                    1.0
-                  ],
-                  "Brightness": 1.1,
-                  "Range": 24,
-                  "Shadows": false
-                }
-              },
               "ProximityPrompt": {
                 "$className": "ProximityPrompt",
                 "$properties": {
@@ -1540,19 +1371,6 @@
                 ],
                 "TopSurface": "Smooth",
                 "BottomSurface": "Smooth"
-              },
-              "PointLight": {
-                "$className": "PointLight",
-                "$properties": {
-                  "Color": [
-                    0.2,
-                    0.85,
-                    1.0
-                  ],
-                  "Brightness": 1.1,
-                  "Range": 24,
-                  "Shadows": false
-                }
               },
               "ProximityPrompt": {
                 "$className": "ProximityPrompt",
@@ -1592,19 +1410,6 @@
                 "TopSurface": "Smooth",
                 "BottomSurface": "Smooth"
               },
-              "PointLight": {
-                "$className": "PointLight",
-                "$properties": {
-                  "Color": [
-                    0.2,
-                    0.85,
-                    1.0
-                  ],
-                  "Brightness": 1.1,
-                  "Range": 24,
-                  "Shadows": false
-                }
-              },
               "ProximityPrompt": {
                 "$className": "ProximityPrompt",
                 "$properties": {
@@ -1643,15 +1448,15 @@
     "ServerScriptService": {
       "$className": "ServerScriptService",
       "Main.server.lua": {
-        "$path": "v0.7/Main.server.lua"
+        "$path": "v0.8/Main.server.lua"
       },
       "Services": {
         "$className": "Folder",
         "MissionService": {
-          "$path": "v0.7/Services/MissionService.lua"
+          "$path": "v0.8/Services/MissionService.lua"
         },
         "ObjectiveService": {
-          "$path": "v0.7/Services/ObjectiveService.lua"
+          "$path": "v0.8/Services/ObjectiveService.lua"
         }
       }
     },
@@ -1660,7 +1465,7 @@
       "StarterPlayerScripts": {
         "$className": "StarterPlayerScripts",
         "HUD.client.lua": {
-          "$path": "v0.7/HUD.client.lua"
+          "$path": "v0.8/HUD.client.lua"
         }
       }
     }

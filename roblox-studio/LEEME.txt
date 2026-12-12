@@ -1,20 +1,20 @@
-ISLAS CAMBIANTES — VERTICAL SLICE 0.7
+ISLAS CAMBIANTES — VERTICAL SLICE 0.8
 
 ABRIR
-1. Extrae todo el ZIP; no abras el Place desde el archivo comprimido.
+1. Extrae todo el ZIP; no abras el Place dentro del archivo comprimido.
 2. En Roblox Studio, elige Archivo > Abrir desde archivo.
-3. Abre IslasCambiantes_Prueba_0.7.rbxlx (comprueba el 0.7).
-4. Pulsa Play. El personaje aparece mirando al oeste; sigue el rumbo del HUD y los letreros cercanos. Usa E para interactuar.
+3. Abre IslasCambiantes_Prueba_0.8.rbxlx (comprueba el 0.8).
+4. Pulsa Play. Sigue el rumbo del HUD y los letreros cercanos. Usa E para interactuar.
+
+RENDIMIENTO
+- Se eliminaron todas las PointLights y se redujo la frecuencia de actualización de la guía del HUD.
+- Aún no se ha medido el FPS en Roblox Studio.
 
 RUTA
-- Centro: punto de aparición y cruce.
+- Centro: inicio.
 - Oeste: recoge una esfera brillante.
-- Este: entrega esa esfera en una baliza apagada.
-- Sin luz en el santuario: vuelve al centro y cruza hacia el oeste.
-- Con luz: vuelve al centro y cruza hacia el este.
+- Este: entrega la esfera en una baliza apagada.
 - Enciende tres balizas para abrir la salida dorada.
-
-Los prompts que no corresponden al estado de carga se ocultan para cada jugador. La salida se muestra solo al desbloquearse.
 
 NOTAS
 - 1 / 3 significa una baliza encendida y dos pendientes.

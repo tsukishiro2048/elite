@@ -1,6 +1,6 @@
 # Islas Cambiantes — Diseño, arquitectura e ingeniería para Roblox
 
-**Estado:** vertical slice local 0.7; incluye un puerto graybox, una expedición en tres islas, rumbo inicial hacia el oeste y rótulos cercanos para reducir el solapamiento visual. Falta probarlo en Roblox Studio.
+**Estado:** vertical slice local 0.8; mantiene la expedición en tres islas, rótulos cercanos y menos luces dinámicas y trabajo de actualización del HUD. Falta probarlo y medirlo en Roblox Studio.
 
 **Plataforma:** Roblox Experience, móvil primero; PC y gamepad compatibles.
 
@@ -10,7 +10,7 @@
 
 **Primera vez en Studio:** sigue la [guía para principiantes](PRIMEROS_PASOS_ROBLOX_STUDIO.md). El flujo acordado es entregar cada iteración en un ZIP que se abre localmente en Roblox Studio.
 
-> La versión 0.7 es un Place local de prueba; no se ha ejecutado aún dentro de Roblox Studio, no incluye persistencia o compras y no está publicada como experiencia de Roblox. La arquitectura posterior descrita aquí sigue siendo propuesta.
+> La versión 0.8 es un Place local de prueba; no se ha ejecutado aún dentro de Roblox Studio, no incluye persistencia o compras y no está publicada como experiencia de Roblox. La arquitectura posterior descrita aquí sigue siendo propuesta.
 
 ---
 
@@ -477,6 +477,6 @@ Primera ronda cualitativa con grupos pequeños: ¿entienden el objetivo?, ¿se c
 - Sin editor abierto ni chat libre creado por jugadores en el lanzamiento.
 - Prototipo primero en un Place; separar Puerto y Expedición en Places distintos cuando el bucle y el grupo estén probados.
 
-**Implementado en la vertical slice 0.7:** se conservan las tres islas —luces al oeste y santuario al este— conectadas por puentes. El cliente oculta los prompts incompatibles con el estado de carga, con validación autoritativa en servidor. El punto de aparición mira al oeste. Se retiraron los rótulos lejanos de nombre de isla, se acortó el alcance y tamaño de rótulos 3D, se desactivó `AlwaysOnTop` y la etiqueta de salida solo aparece cuando se desbloquea. Los objetivos están separados por más de 194 studs; el generador exige una distancia estrictamente superior a 194.
+**Implementado en la vertical slice 0.8:** se conservan las tres islas separadas y la guía de rumbo de 0.7. Se eliminaron todas las instancias `PointLight`; faro, fragmentos y balizas se distinguen por material y color. El HUD consulta la zona cada 0,5 s, no en cada frame. Los rótulos siguen cerca de los objetivos y la salida solo aparece cuando se desbloquea. La distancia mínima entre esferas y balizas es 194,2 studs; el generador exige más de 194.
 
-**Verificación pendiente:** Place XML, scripts Luau y estructura/posición se pueden validar estáticamente; el aspecto y flujo todavía requieren ejecución dentro de Roblox Studio. Comprobar especialmente que los letreros no se monten unos sobre otros desde el spawn y que el puente oeste se vea desde el punto de aparición.
+**Verificación pendiente:** sintaxis Luau, XML, estructura del mapa, número de luces y ZIP se pueden validar estáticamente. El rendimiento y el bug visual necesitan comprobación real en Roblox Studio; todavía no se ha hecho un perfil de fotogramas allí.
