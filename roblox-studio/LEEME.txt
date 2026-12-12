@@ -1,22 +1,24 @@
-ISLAS CAMBIANTES — PROTOTIPO 0.1
+ISLAS CAMBIANTES — VERTICAL SLICE 0.2
 
 ABRIR EL JUEGO
 1. Extrae todo el ZIP a una carpeta fácil de encontrar, por ejemplo Documentos\IslasCambiantes.
 2. Abre Roblox Studio.
 3. En Studio, usa File (Archivo) > Open from File (Abrir desde archivo).
-4. Selecciona IslasCambiantes_Prueba.rbxlx dentro de la carpeta que extrajiste.
-5. Cuando cargue el escenario, pulsa Play para probarlo. Pulsa Stop para terminar.
+4. Selecciona IslasCambiantes_Prueba_0.2.rbxlx dentro de la carpeta extraída.
+5. Espera a que cargue el Place y pulsa Play para probarlo. Pulsa Stop para terminar.
 
 CÓMO JUGAR
-- Camina hacia las esferas luminosas.
-- Cuando aparezca el aviso, pulsa E para recoger una luz.
-- Reúne las 3 luces. El objetivo es compartido por quienes estén en la partida.
-- Ve al faro y pulsa E para reclamar 5 semillas de prueba.
-- El HUD de la parte superior muestra el progreso.
+1. Apareces en el Puerto de Bruma. Acércate al tablón de contratos y usa el aviso para iniciar “Reavivar los faros”.
+2. En la expedición, recoge una esfera luminosa y entrégala en una baliza apagada.
+3. Repite hasta encender las tres balizas. La misma persona puede hacer todo; también pueden cooperar hasta cuatro.
+4. Cuando se desbloquee la salida, acércate y usa el aviso para extraer.
+5. La expedición da 5 semillas de sesión a cada participante. Usa uno de los portales de regreso para volver al puerto. No se inicia otra misión automáticamente.
 
-NOTAS
-- Es una prueba local y no hace falta publicarla.
-- Las semillas no se guardan; al detener y volver a iniciar la prueba, se reinicia la misión.
-- No incluye tienda, compras, DataStore ni teletransporte.
-- La carpeta fuente contiene los scripts editables y el archivo de proyecto. No hace falta abrirlos para jugar.
-- Si Studio muestra un error, abre View > Output y guarda el texto del error para revisarlo.
+CONTROLES Y NOTAS
+- En teclado se usa E. Roblox muestra su aviso de interacción en pantalla táctil y gamepad.
+- Cualquier participante puede volver al puerto por su cuenta. Si quedan otras personas, ellas pueden continuar; si no queda ninguna, la expedición se cierra.
+- Abandonar antes de extraer no da la recompensa de esa misión, pero tampoco quita semillas de sesión anteriores.
+- Las semillas solo duran mientras está abierto ese servidor de prueba; no hay DataStore.
+- Esta versión incluye un puerto graybox, una expedición y dos servicios de servidor: MissionService y ObjectiveService.
+- No incluye tienda, Robux, teletransporte entre Places ni publicación pública.
+- Si Studio muestra un error, abre View > Output y comparte el mensaje rojo completo.

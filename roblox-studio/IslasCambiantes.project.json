@@ -1,5 +1,5 @@
 {
-  "name": "Islas Cambiantes - Prototipo",
+  "name": "Islas Cambiantes - Vertical Slice 0.2",
   "tree": {
     "$className": "DataModel",
     "Workspace": {
@@ -10,222 +10,944 @@
       },
       "IslasCambiantesPrototype": {
         "$className": "Folder",
-        "IslaPrincipal": {
-          "$className": "Part",
-          "$properties": {
-            "Anchored": true,
-            "CanCollide": true,
-            "Material": "Grass",
-            "Color": [0.357, 0.49, 0.435],
-            "Position": [0, 0, 0],
-            "Size": [80, 4, 80],
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          }
-        },
-        "CaminoAlFaro": {
-          "$className": "Part",
-          "$properties": {
-            "Anchored": true,
-            "CanCollide": true,
-            "Material": "WoodPlanks",
-            "Color": [0.51, 0.39, 0.26],
-            "Position": [0, 2.14, 0],
-            "Size": [7, 0.28, 48],
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          }
-        },
-        "PuntoDeAparicion": {
-          "$className": "SpawnLocation",
-          "$properties": {
-            "Anchored": true,
-            "Neutral": true,
-            "Duration": 0,
-            "Material": "Neon",
-            "Color": [0.36, 0.79, 0.76],
-            "Position": [0, 2.6, 27],
-            "Size": [8, 1, 8]
-          }
-        },
-        "Pedestal_1": {
-          "$className": "Part",
-          "$properties": {
-            "Anchored": true,
-            "Material": "Slate",
-            "Color": [0.36, 0.43, 0.43],
-            "Position": [-22, 2.42, 0],
-            "Size": [8, 0.85, 8]
-          }
-        },
-        "Pedestal_2": {
-          "$className": "Part",
-          "$properties": {
-            "Anchored": true,
-            "Material": "Slate",
-            "Color": [0.36, 0.43, 0.43],
-            "Position": [22, 2.42, 0],
-            "Size": [8, 0.85, 8]
-          }
-        },
-        "Pedestal_3": {
-          "$className": "Part",
-          "$properties": {
-            "Anchored": true,
-            "Material": "Slate",
-            "Color": [0.36, 0.43, 0.43],
-            "Position": [0, 2.42, -12],
-            "Size": [8, 0.85, 8]
-          }
-        },
-        "Faro": {
-          "$className": "Part",
-          "$properties": {
-            "Anchored": true,
-            "CanCollide": true,
-            "Material": "Metal",
-            "Color": [0.37, 0.45, 0.5],
-            "Position": [0, 7, -28],
-            "Size": [5, 10, 5],
-            "TopSurface": "Smooth",
-            "BottomSurface": "Smooth"
-          },
-          "PointLight": {
-            "$className": "PointLight",
-            "$properties": {
-              "Color": [1, 0.82, 0.45],
-              "Range": 20,
-              "Brightness": 0.4,
-              "Shadows": false
-            }
-          },
-          "ProximityPrompt": {
-            "$className": "ProximityPrompt",
-            "$properties": {
-              "ActionText": "Activar",
-              "ObjectText": "Faro",
-              "KeyboardKeyCode": "E",
-              "GamepadKeyCode": "ButtonX",
-              "HoldDuration": 0.2,
-              "MaxActivationDistance": 10,
-              "RequiresLineOfSight": false,
-              "Enabled": false
-            }
-          }
-        },
-        "LuzDelFaro": {
-          "$className": "Part",
-          "$properties": {
-            "Shape": "Ball",
-            "Anchored": true,
-            "CanCollide": false,
-            "Material": "Neon",
-            "Color": [1, 0.82, 0.45],
-            "Position": [0, 12, -28],
-            "Size": [3, 3, 3]
-          }
-        },
-        "Luces": {
+        "Puerto": {
           "$className": "Folder",
-          "Luz_1": {
+          "IslaPuerto": {
             "$className": "Part",
             "$properties": {
-              "Shape": "Ball",
               "Anchored": true,
-              "CanCollide": false,
+              "CanCollide": true,
+              "Material": "Grass",
+              "Color": [
+                0.36,
+                0.52,
+                0.48
+              ],
+              "Position": [
+                -180,
+                0,
+                0
+              ],
+              "Size": [
+                72,
+                4,
+                72
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth"
+            }
+          },
+          "PasarelaPuerto": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": true,
+              "Material": "WoodPlanks",
+              "Color": [
+                0.51,
+                0.39,
+                0.26
+              ],
+              "Position": [
+                -180,
+                2.14,
+                2
+              ],
+              "Size": [
+                10,
+                0.28,
+                38
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth"
+            }
+          },
+          "SpawnPuerto": {
+            "$className": "SpawnLocation",
+            "$properties": {
+              "Anchored": true,
+              "Neutral": true,
+              "Duration": 0,
               "Material": "Neon",
-              "Color": [1, 0.88, 0.56],
-              "Position": [-22, 4.35, 0],
-              "Size": [2.5, 2.5, 2.5]
+              "Color": [
+                0.36,
+                0.79,
+                0.76
+              ],
+              "Position": [
+                -180,
+                2.6,
+                25
+              ],
+              "Size": [
+                8,
+                1,
+                8
+              ]
+            }
+          },
+          "TablonContratos": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": true,
+              "Material": "WoodPlanks",
+              "Color": [
+                0.57,
+                0.43,
+                0.28
+              ],
+              "Position": [
+                -180,
+                6,
+                -17
+              ],
+              "Size": [
+                5,
+                8,
+                2
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth"
             },
             "PointLight": {
               "$className": "PointLight",
               "$properties": {
-                "Color": [1, 0.88, 0.56],
-                "Range": 11,
-                "Brightness": 1.2,
+                "Color": [
+                  0.55,
+                  0.88,
+                  0.9
+                ],
+                "Brightness": 0.45,
+                "Range": 14,
                 "Shadows": false
               }
             },
             "ProximityPrompt": {
               "$className": "ProximityPrompt",
               "$properties": {
-                "ActionText": "Recoger",
-                "ObjectText": "Luz",
+                "ActionText": "Iniciar",
+                "ObjectText": "Reavivar los faros",
                 "KeyboardKeyCode": "E",
                 "GamepadKeyCode": "ButtonX",
-                "HoldDuration": 0.2,
-                "MaxActivationDistance": 10,
+                "HoldDuration": 0.35,
+                "MaxActivationDistance": 12,
                 "RequiresLineOfSight": false,
                 "Enabled": true
               }
             }
           },
-          "Luz_2": {
+          "FaroDelPuerto": {
             "$className": "Part",
             "$properties": {
-              "Shape": "Ball",
               "Anchored": true,
-              "CanCollide": false,
-              "Material": "Neon",
-              "Color": [1, 0.88, 0.56],
-              "Position": [22, 4.35, 0],
-              "Size": [2.5, 2.5, 2.5]
+              "CanCollide": true,
+              "Material": "Metal",
+              "Color": [
+                0.36,
+                0.57,
+                0.61
+              ],
+              "Position": [
+                -207,
+                7,
+                0
+              ],
+              "Size": [
+                3,
+                10,
+                3
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth"
             },
             "PointLight": {
               "$className": "PointLight",
               "$properties": {
-                "Color": [1, 0.88, 0.56],
-                "Range": 11,
-                "Brightness": 1.2,
+                "Color": [
+                  0.39,
+                  0.85,
+                  0.92
+                ],
+                "Brightness": 1.0,
+                "Range": 24,
                 "Shadows": false
-              }
-            },
-            "ProximityPrompt": {
-              "$className": "ProximityPrompt",
-              "$properties": {
-                "ActionText": "Recoger",
-                "ObjectText": "Luz",
-                "KeyboardKeyCode": "E",
-                "GamepadKeyCode": "ButtonX",
-                "HoldDuration": 0.2,
-                "MaxActivationDistance": 10,
-                "RequiresLineOfSight": false,
-                "Enabled": true
               }
             }
           },
-          "Luz_3": {
+          "BancoPuerto": {
             "$className": "Part",
             "$properties": {
-              "Shape": "Ball",
+              "Anchored": true,
+              "CanCollide": true,
+              "Material": "WoodPlanks",
+              "Color": [
+                0.48,
+                0.37,
+                0.25
+              ],
+              "Position": [
+                -162,
+                2.8,
+                20
+              ],
+              "Size": [
+                10,
+                1,
+                2
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth"
+            }
+          }
+        },
+        "Expedicion": {
+          "$className": "Folder",
+          "IslaExpedicion": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": true,
+              "Material": "Grass",
+              "Color": [
+                0.34,
+                0.5,
+                0.42
+              ],
+              "Position": [
+                0,
+                0,
+                0
+              ],
+              "Size": [
+                112,
+                4,
+                112
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth"
+            }
+          },
+          "CaminoPrincipal": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": true,
+              "Material": "WoodPlanks",
+              "Color": [
+                0.52,
+                0.42,
+                0.3
+              ],
+              "Position": [
+                0,
+                2.14,
+                -1
+              ],
+              "Size": [
+                7,
+                0.28,
+                92
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth"
+            }
+          },
+          "CaminoOeste": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": true,
+              "Material": "WoodPlanks",
+              "Color": [
+                0.52,
+                0.42,
+                0.3
+              ],
+              "Position": [
+                -17,
+                2.14,
+                12
+              ],
+              "Size": [
+                34,
+                0.28,
+                5
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth"
+            }
+          },
+          "CaminoEste": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": true,
+              "Material": "WoodPlanks",
+              "Color": [
+                0.52,
+                0.42,
+                0.3
+              ],
+              "Position": [
+                17,
+                2.14,
+                -12
+              ],
+              "Size": [
+                34,
+                0.28,
+                5
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth"
+            }
+          },
+          "PuntoDeAparicion": {
+            "$className": "Part",
+            "$properties": {
               "Anchored": true,
               "CanCollide": false,
               "Material": "Neon",
-              "Color": [1, 0.88, 0.56],
-              "Position": [0, 4.35, -12],
-              "Size": [2.5, 2.5, 2.5]
+              "Color": [
+                0.36,
+                0.79,
+                0.76
+              ],
+              "Position": [
+                0,
+                3,
+                40
+              ],
+              "Size": [
+                2,
+                1,
+                2
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth",
+              "Transparency": 1,
+              "CanQuery": false
+            }
+          },
+          "PortalRetorno": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": false,
+              "Material": "Neon",
+              "Color": [
+                0.25,
+                0.76,
+                0.78
+              ],
+              "Position": [
+                0,
+                7,
+                47
+              ],
+              "Size": [
+                6,
+                10,
+                3
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth"
             },
             "PointLight": {
               "$className": "PointLight",
               "$properties": {
-                "Color": [1, 0.88, 0.56],
-                "Range": 11,
-                "Brightness": 1.2,
+                "Color": [
+                  0.3,
+                  0.9,
+                  0.95
+                ],
+                "Brightness": 0.8,
+                "Range": 18,
                 "Shadows": false
               }
             },
             "ProximityPrompt": {
               "$className": "ProximityPrompt",
               "$properties": {
-                "ActionText": "Recoger",
-                "ObjectText": "Luz",
+                "ActionText": "Volver",
+                "ObjectText": "Puerto de Bruma",
                 "KeyboardKeyCode": "E",
                 "GamepadKeyCode": "ButtonX",
-                "HoldDuration": 0.2,
-                "MaxActivationDistance": 10,
+                "HoldDuration": 1.0,
+                "MaxActivationDistance": 12,
                 "RequiresLineOfSight": false,
-                "Enabled": true
+                "Enabled": false
+              }
+            }
+          },
+          "Salida": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": false,
+              "Material": "Neon",
+              "Color": [
+                1.0,
+                0.78,
+                0.4
+              ],
+              "Position": [
+                0,
+                7,
+                -49
+              ],
+              "Size": [
+                6,
+                10,
+                3
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth"
+            },
+            "PointLight": {
+              "$className": "PointLight",
+              "$properties": {
+                "Color": [
+                  1.0,
+                  0.72,
+                  0.28
+                ],
+                "Brightness": 0.35,
+                "Range": 20,
+                "Shadows": false
+              }
+            },
+            "ProximityPrompt": {
+              "$className": "ProximityPrompt",
+              "$properties": {
+                "ActionText": "Extraer",
+                "ObjectText": "Salida de la expedición",
+                "KeyboardKeyCode": "E",
+                "GamepadKeyCode": "ButtonX",
+                "HoldDuration": 0.35,
+                "MaxActivationDistance": 12,
+                "RequiresLineOfSight": false,
+                "Enabled": false
+              }
+            }
+          },
+          "PortalRetornoSalida": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": false,
+              "Material": "Neon",
+              "Color": [
+                0.25,
+                0.76,
+                0.78
+              ],
+              "Position": [
+                9,
+                7,
+                -49
+              ],
+              "Size": [
+                6,
+                10,
+                3
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth"
+            },
+            "PointLight": {
+              "$className": "PointLight",
+              "$properties": {
+                "Color": [
+                  0.3,
+                  0.9,
+                  0.95
+                ],
+                "Brightness": 0.6,
+                "Range": 16,
+                "Shadows": false
+              }
+            },
+            "ProximityPrompt": {
+              "$className": "ProximityPrompt",
+              "$properties": {
+                "ActionText": "Volver",
+                "ObjectText": "Puerto de Bruma",
+                "KeyboardKeyCode": "E",
+                "GamepadKeyCode": "ButtonX",
+                "HoldDuration": 0.5,
+                "MaxActivationDistance": 12,
+                "RequiresLineOfSight": false,
+                "Enabled": false
+              }
+            }
+          },
+          "PedestalLuz_1": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": true,
+              "Material": "Slate",
+              "Color": [
+                0.36,
+                0.43,
+                0.43
+              ],
+              "Position": [
+                -34,
+                2.4,
+                28
+              ],
+              "Size": [
+                6,
+                0.8,
+                6
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth"
+            }
+          },
+          "PedestalLuz_2": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": true,
+              "Material": "Slate",
+              "Color": [
+                0.36,
+                0.43,
+                0.43
+              ],
+              "Position": [
+                34,
+                2.4,
+                5
+              ],
+              "Size": [
+                6,
+                0.8,
+                6
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth"
+            }
+          },
+          "PedestalLuz_3": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": true,
+              "Material": "Slate",
+              "Color": [
+                0.36,
+                0.43,
+                0.43
+              ],
+              "Position": [
+                0,
+                2.4,
+                -27
+              ],
+              "Size": [
+                6,
+                0.8,
+                6
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth"
+            }
+          },
+          "PedestalBaliza_1": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": true,
+              "Material": "Slate",
+              "Color": [
+                0.36,
+                0.43,
+                0.43
+              ],
+              "Position": [
+                -24,
+                2.45,
+                12
+              ],
+              "Size": [
+                8,
+                0.9,
+                8
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth"
+            }
+          },
+          "PedestalBaliza_2": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": true,
+              "Material": "Slate",
+              "Color": [
+                0.36,
+                0.43,
+                0.43
+              ],
+              "Position": [
+                24,
+                2.45,
+                -12
+              ],
+              "Size": [
+                8,
+                0.9,
+                8
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth"
+            }
+          },
+          "PedestalBaliza_3": {
+            "$className": "Part",
+            "$properties": {
+              "Anchored": true,
+              "CanCollide": true,
+              "Material": "Slate",
+              "Color": [
+                0.36,
+                0.43,
+                0.43
+              ],
+              "Position": [
+                0,
+                2.45,
+                -40
+              ],
+              "Size": [
+                8,
+                0.9,
+                8
+              ],
+              "TopSurface": "Smooth",
+              "BottomSurface": "Smooth"
+            }
+          },
+          "Fragmentos": {
+            "$className": "Folder",
+            "Fragmento_1": {
+              "$className": "Part",
+              "$properties": {
+                "Anchored": true,
+                "CanCollide": false,
+                "Material": "Neon",
+                "Color": [
+                  1.0,
+                  0.88,
+                  0.56
+                ],
+                "Position": [
+                  -34,
+                  4.1,
+                  28
+                ],
+                "Size": [
+                  2.5,
+                  2.5,
+                  2.5
+                ],
+                "TopSurface": "Smooth",
+                "BottomSurface": "Smooth",
+                "Shape": "Ball",
+                "CanTouch": false
+              },
+              "PointLight": {
+                "$className": "PointLight",
+                "$properties": {
+                  "Color": [
+                    1.0,
+                    0.88,
+                    0.56
+                  ],
+                  "Brightness": 1.2,
+                  "Range": 12,
+                  "Shadows": false
+                }
+              },
+              "ProximityPrompt": {
+                "$className": "ProximityPrompt",
+                "$properties": {
+                  "ActionText": "Recoger",
+                  "ObjectText": "Fragmento de luz",
+                  "KeyboardKeyCode": "E",
+                  "GamepadKeyCode": "ButtonX",
+                  "HoldDuration": 0.25,
+                  "MaxActivationDistance": 10,
+                  "RequiresLineOfSight": false,
+                  "Enabled": false
+                }
+              }
+            },
+            "Fragmento_2": {
+              "$className": "Part",
+              "$properties": {
+                "Anchored": true,
+                "CanCollide": false,
+                "Material": "Neon",
+                "Color": [
+                  1.0,
+                  0.88,
+                  0.56
+                ],
+                "Position": [
+                  34,
+                  4.1,
+                  5
+                ],
+                "Size": [
+                  2.5,
+                  2.5,
+                  2.5
+                ],
+                "TopSurface": "Smooth",
+                "BottomSurface": "Smooth",
+                "Shape": "Ball",
+                "CanTouch": false
+              },
+              "PointLight": {
+                "$className": "PointLight",
+                "$properties": {
+                  "Color": [
+                    1.0,
+                    0.88,
+                    0.56
+                  ],
+                  "Brightness": 1.2,
+                  "Range": 12,
+                  "Shadows": false
+                }
+              },
+              "ProximityPrompt": {
+                "$className": "ProximityPrompt",
+                "$properties": {
+                  "ActionText": "Recoger",
+                  "ObjectText": "Fragmento de luz",
+                  "KeyboardKeyCode": "E",
+                  "GamepadKeyCode": "ButtonX",
+                  "HoldDuration": 0.25,
+                  "MaxActivationDistance": 10,
+                  "RequiresLineOfSight": false,
+                  "Enabled": false
+                }
+              }
+            },
+            "Fragmento_3": {
+              "$className": "Part",
+              "$properties": {
+                "Anchored": true,
+                "CanCollide": false,
+                "Material": "Neon",
+                "Color": [
+                  1.0,
+                  0.88,
+                  0.56
+                ],
+                "Position": [
+                  0,
+                  4.1,
+                  -27
+                ],
+                "Size": [
+                  2.5,
+                  2.5,
+                  2.5
+                ],
+                "TopSurface": "Smooth",
+                "BottomSurface": "Smooth",
+                "Shape": "Ball",
+                "CanTouch": false
+              },
+              "PointLight": {
+                "$className": "PointLight",
+                "$properties": {
+                  "Color": [
+                    1.0,
+                    0.88,
+                    0.56
+                  ],
+                  "Brightness": 1.2,
+                  "Range": 12,
+                  "Shadows": false
+                }
+              },
+              "ProximityPrompt": {
+                "$className": "ProximityPrompt",
+                "$properties": {
+                  "ActionText": "Recoger",
+                  "ObjectText": "Fragmento de luz",
+                  "KeyboardKeyCode": "E",
+                  "GamepadKeyCode": "ButtonX",
+                  "HoldDuration": 0.25,
+                  "MaxActivationDistance": 10,
+                  "RequiresLineOfSight": false,
+                  "Enabled": false
+                }
+              }
+            }
+          },
+          "Balizas": {
+            "$className": "Folder",
+            "Baliza_1": {
+              "$className": "Part",
+              "$properties": {
+                "Anchored": true,
+                "CanCollide": true,
+                "Material": "Metal",
+                "Color": [
+                  0.37,
+                  0.47,
+                  0.54
+                ],
+                "Position": [
+                  -24,
+                  7,
+                  12
+                ],
+                "Size": [
+                  4,
+                  10,
+                  4
+                ],
+                "TopSurface": "Smooth",
+                "BottomSurface": "Smooth"
+              },
+              "PointLight": {
+                "$className": "PointLight",
+                "$properties": {
+                  "Color": [
+                    1.0,
+                    0.82,
+                    0.45
+                  ],
+                  "Brightness": 0.35,
+                  "Range": 14,
+                  "Shadows": false
+                }
+              },
+              "ProximityPrompt": {
+                "$className": "ProximityPrompt",
+                "$properties": {
+                  "ActionText": "Entregar luz",
+                  "ObjectText": "Baliza 1",
+                  "KeyboardKeyCode": "E",
+                  "GamepadKeyCode": "ButtonX",
+                  "HoldDuration": 0.3,
+                  "MaxActivationDistance": 10,
+                  "RequiresLineOfSight": false,
+                  "Enabled": false
+                }
+              }
+            },
+            "Baliza_2": {
+              "$className": "Part",
+              "$properties": {
+                "Anchored": true,
+                "CanCollide": true,
+                "Material": "Metal",
+                "Color": [
+                  0.37,
+                  0.47,
+                  0.54
+                ],
+                "Position": [
+                  24,
+                  7,
+                  -12
+                ],
+                "Size": [
+                  4,
+                  10,
+                  4
+                ],
+                "TopSurface": "Smooth",
+                "BottomSurface": "Smooth"
+              },
+              "PointLight": {
+                "$className": "PointLight",
+                "$properties": {
+                  "Color": [
+                    1.0,
+                    0.82,
+                    0.45
+                  ],
+                  "Brightness": 0.35,
+                  "Range": 14,
+                  "Shadows": false
+                }
+              },
+              "ProximityPrompt": {
+                "$className": "ProximityPrompt",
+                "$properties": {
+                  "ActionText": "Entregar luz",
+                  "ObjectText": "Baliza 2",
+                  "KeyboardKeyCode": "E",
+                  "GamepadKeyCode": "ButtonX",
+                  "HoldDuration": 0.3,
+                  "MaxActivationDistance": 10,
+                  "RequiresLineOfSight": false,
+                  "Enabled": false
+                }
+              }
+            },
+            "Baliza_3": {
+              "$className": "Part",
+              "$properties": {
+                "Anchored": true,
+                "CanCollide": true,
+                "Material": "Metal",
+                "Color": [
+                  0.37,
+                  0.47,
+                  0.54
+                ],
+                "Position": [
+                  0,
+                  7,
+                  -40
+                ],
+                "Size": [
+                  4,
+                  10,
+                  4
+                ],
+                "TopSurface": "Smooth",
+                "BottomSurface": "Smooth"
+              },
+              "PointLight": {
+                "$className": "PointLight",
+                "$properties": {
+                  "Color": [
+                    1.0,
+                    0.82,
+                    0.45
+                  ],
+                  "Brightness": 0.35,
+                  "Range": 14,
+                  "Shadows": false
+                }
+              },
+              "ProximityPrompt": {
+                "$className": "ProximityPrompt",
+                "$properties": {
+                  "ActionText": "Entregar luz",
+                  "ObjectText": "Baliza 3",
+                  "KeyboardKeyCode": "E",
+                  "GamepadKeyCode": "ButtonX",
+                  "HoldDuration": 0.3,
+                  "MaxActivationDistance": 10,
+                  "RequiresLineOfSight": false,
+                  "Enabled": false
+                }
               }
             }
           }
@@ -236,15 +958,32 @@
       "$className": "Lighting",
       "$properties": {
         "Brightness": 2,
-        "ClockTime": 14,
-        "Ambient": [0.43, 0.52, 0.58],
-        "OutdoorAmbient": [0.5, 0.58, 0.65]
+        "ClockTime": 14.5,
+        "Ambient": [
+          0.43,
+          0.52,
+          0.58
+        ],
+        "OutdoorAmbient": [
+          0.5,
+          0.58,
+          0.65
+        ]
       }
     },
     "ServerScriptService": {
       "$className": "ServerScriptService",
-      "Prototype.server.lua": {
-        "$path": "prototype/Prototype.server.lua"
+      "Main.server.lua": {
+        "$path": "v0.2/Main.server.lua"
+      },
+      "Services": {
+        "$className": "Folder",
+        "MissionService": {
+          "$path": "v0.2/Services/MissionService.lua"
+        },
+        "ObjectiveService": {
+          "$path": "v0.2/Services/ObjectiveService.lua"
+        }
       }
     },
     "StarterPlayer": {
@@ -252,7 +991,7 @@
       "StarterPlayerScripts": {
         "$className": "StarterPlayerScripts",
         "HUD.client.lua": {
-          "$path": "prototype/HUD.client.lua"
+          "$path": "v0.2/HUD.client.lua"
         }
       }
     }
